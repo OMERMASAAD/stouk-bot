@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-23T18:48:08.099070+00:00",
+  "updated_at": "2026-12-23T21:08:04.438092+00:00",
   "strategy": "Bottom Radar — Second Leg Setup",
   "count": 11,
   "diagnostics": {
     "symbols_total": 6867,
-    "data_coverage_pct": 93.5,
-    "price_pass": 1196,
-    "prior_rally_pass": 300,
-    "days_since_peak_pass": 132,
-    "float_available": 132,
-    "float_exact": 1,
-    "float_pass": 80,
+    "data_coverage_pct": 93.6,
+    "price_pass": 1200,
+    "prior_rally_pass": 304,
+    "days_since_peak_pass": 137,
+    "float_available": 137,
+    "float_exact": 2,
+    "float_pass": 85,
     "float_mode": "auto",
     "float_sources": {
-      "yahoo_outstanding": 128,
-      "sec_edgar": 3,
-      "yahoo_float": 1
+      "yahoo_outstanding": 131,
+      "sec_edgar": 4,
+      "yahoo_float": 2
     },
     "float_status": {
+      "bound": 56,
       "too_big": 52,
-      "bound": 53,
-      "unverified": 26,
-      "exact": 1
+      "unverified": 27,
+      "exact": 2
     },
     "sec_status": {
-      "skipped": 129,
-      "used": 3
+      "skipped": 133,
+      "used": 4
     },
     "reject_reasons": {
       "float_too_big": 52,
-      "no_return_to_base": 52,
-      "breakdown": 2,
-      "peak_is_last_bar": 15
+      "breakdown": 3,
+      "no_return_to_base": 55,
+      "peak_is_last_bar": 16
     },
     "news": {
-      "tickers_with_headlines": 64,
+      "tickers_with_headlines": 68,
       "tickers_with_earnings_dates": 0,
-      "headlines_total": 282,
+      "headlines_total": 295,
       "warnings_found": 1,
       "catalysts_found": 0
     },
@@ -44,15 +44,15 @@
       {
         "ticker": "MTEK",
         "reason": "peak_is_last_bar",
-        "price": 2.25,
-        "rally_pct": 2085.7,
+        "price": 2.28,
+        "rally_pct": 2099.9,
         "days_since_peak": 0,
         "float": 14493839
       },
       {
         "ticker": "CSAI",
         "reason": "peak_is_last_bar",
-        "price": 1.91,
+        "price": 1.94,
         "rally_pct": 574.3,
         "days_since_peak": 0,
         "float": 2121127
@@ -60,95 +60,95 @@
       {
         "ticker": "XHLD",
         "reason": "peak_is_last_bar",
-        "price": 2.24,
-        "rally_pct": 280.0,
+        "price": 2.35,
+        "rally_pct": 295.0,
         "days_since_peak": 0,
         "float": 16949179
       },
       {
         "ticker": "AREC",
         "reason": "float_too_big",
-        "price": 1.78,
-        "rally_pct": 219.3,
+        "price": 1.68,
+        "rally_pct": 226.3,
         "days_since_peak": 0,
         "float": 107000433
       },
       {
         "ticker": "FEBO",
         "reason": "peak_is_last_bar",
-        "price": 1.22,
-        "rally_pct": 197.6,
+        "price": 1.32,
+        "rally_pct": 220.7,
         "days_since_peak": 0,
         "float": 11062500
       },
       {
+        "ticker": "LBGJ",
+        "reason": "peak_is_last_bar",
+        "price": 4.15,
+        "rally_pct": 203.5,
+        "days_since_peak": 0,
+        "float": 9710426
+      },
+      {
         "ticker": "FEAM",
         "reason": "float_too_big",
-        "price": 4.05,
+        "price": 3.94,
         "rally_pct": 187.6,
         "days_since_peak": 0,
         "float": 49634871
       },
       {
-        "ticker": "LBGJ",
-        "reason": "peak_is_last_bar",
-        "price": 4.0,
-        "rally_pct": 186.5,
-        "days_since_peak": 0,
-        "float": 9710426
-      },
-      {
         "ticker": "XRX",
         "reason": "float_too_big",
-        "price": 1.24,
+        "price": 1.16,
         "rally_pct": 182.4,
         "days_since_peak": 0,
         "float": 140952877
       },
       {
+        "ticker": "HTCR",
+        "reason": "peak_is_last_bar",
+        "price": 2.66,
+        "rally_pct": 172.5,
+        "days_since_peak": 0,
+        "float": 1553308
+      },
+      {
         "ticker": "USDEW",
         "reason": "peak_is_last_bar",
-        "price": 1.55,
+        "price": 1.5,
         "rally_pct": 167.0,
         "days_since_peak": 0,
         "float": 24029383
       },
       {
+        "ticker": "HCWB",
+        "reason": "peak_is_last_bar",
+        "price": 1.52,
+        "rally_pct": 166.7,
+        "days_since_peak": 0,
+        "float": 3139938
+      },
+      {
+        "ticker": "ETS",
+        "reason": "float_too_big",
+        "price": 3.5,
+        "rally_pct": 164.0,
+        "days_since_peak": 0,
+        "float": 44550009
+      },
+      {
         "ticker": "LXEH",
         "reason": "peak_is_last_bar",
-        "price": 2.14,
+        "price": 2.09,
         "rally_pct": 156.7,
         "days_since_peak": 0,
         "float": 26916667
       },
       {
-        "ticker": "ETS",
-        "reason": "float_too_big",
-        "price": 3.46,
-        "rally_pct": 155.4,
-        "days_since_peak": 0,
-        "float": 44550009
-      },
-      {
-        "ticker": "HCWB",
-        "reason": "peak_is_last_bar",
-        "price": 1.4,
-        "rally_pct": 155.1,
-        "days_since_peak": 0,
-        "float": 3139938
-      },
-      {
-        "ticker": "HTCR",
-        "reason": "peak_is_last_bar",
-        "price": 2.28,
-        "rally_pct": 154.3,
-        "days_since_peak": 0,
-        "float": 1553308
-      },
-      {
         "ticker": "LX",
         "reason": "float_too_big",
-        "price": 1.09,
+        "price": 1.05,
         "rally_pct": 146.1,
         "days_since_peak": 0,
         "float": 164788274
@@ -156,7 +156,7 @@
       {
         "ticker": "MWG",
         "reason": "peak_is_last_bar",
-        "price": 1.41,
+        "price": 1.43,
         "rally_pct": 144.4,
         "days_since_peak": 0,
         "float": 5142024
@@ -207,587 +207,14 @@
   },
   "stats": {
     "ready": 0,
-    "semi_ready": 2,
-    "watching": 9,
+    "semi_ready": 1,
+    "watching": 10,
     "warnings": 0,
     "catalysts": 0
   },
   "signals": [
     {
-      "price": 1.4842,
-      "float": "≤ 7.6M",
-      "float_exact": false,
-      "float_source": "yahoo_outstanding",
-      "shares_outstanding": 7591447,
-      "stage": "شبه جاهز",
-      "readiness_score": 60,
-      "days_since_peak": 12,
-      "base_support": 0.93,
-      "distance_from_base_pct": 59.59,
-      "has_upcoming_catalyst": false,
-      "catalyst_detail": "",
-      "has_warning": false,
-      "warning_detail": "",
-      "pattern_type": "قاع مزدوج (Double Bottom)",
-      "pattern_detail": {
-        "type": "قاع مزدوج (Double Bottom)",
-        "detail": "قاعان عند 1.49 و1.52 (فارق أقل من 5%)",
-        "level": 1.5201,
-        "neckline": 1.6199,
-        "bars": 3
-      },
-      "indicators": {
-        "rsi": 49.49,
-        "rsi_prev": 41.65,
-        "ema9": 1.3771,
-        "ema20": 1.4488,
-        "vwap": 1.2605,
-        "rvol": 1.98,
-        "macd_hist": -0.00261
-      },
-      "checklist": [
-        {
-          "key": "near_base",
-          "rule": "قريب من منطقة القاع (أقل من 15%)",
-          "points": 20,
-          "status": false,
-          "note": "البعد الحالي عن القاع 59.6% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
-        },
-        {
-          "key": "pattern",
-          "rule": "قاع مزدوج (Double Bottom)",
-          "points": 15,
-          "status": true
-        },
-        {
-          "key": "stable",
-          "rule": "ثبات الدعم لـ 5 جلسات",
-          "points": 15,
-          "status": true
-        },
-        {
-          "key": "rsi",
-          "rule": "RSI يتحسن من التشبع البيعي",
-          "points": 10,
-          "status": true
-        },
-        {
-          "key": "volume",
-          "rule": "جفاف البيع وهدوء الفوليوم (RVOL <= 0.8x)",
-          "points": 10,
-          "status": false
-        },
-        {
-          "key": "ema20",
-          "rule": "استعادة EMA20 (الإغلاق فوق المتوسط)",
-          "points": 10,
-          "status": true
-        },
-        {
-          "key": "vwap",
-          "rule": "السعر فوق VWAP",
-          "points": 5,
-          "status": true
-        },
-        {
-          "key": "macd",
-          "rule": "تحسن MACD Histogram",
-          "points": 5,
-          "status": true
-        },
-        {
-          "key": "catalyst",
-          "rule": "محفز مستقبلي قادم",
-          "points": 10,
-          "status": false
-        }
-      ],
-      "missing_conditions": [
-        "السعر بعيد عن منطقة القاع (أكثر من 15%)",
-        "الفوليوم لم يجف بعد ولا يوجد زخم خفيف مبكر",
-        "لا يوجد محفز مستقبلي معروف خلال 7–30 يومًا"
-      ],
-      "event_date": "2026-12-04",
-      "event_price": 1.72,
-      "prior_base": 0.93,
-      "prior_high": 1.88,
-      "prior_rally_pct": 102.15,
-      "surge_pct": 102.15,
-      "max_drawdown_pct": 44.68,
-      "drawdown_pct": 21.06,
-      "float_shares": 7591447,
-      "support": {
-        "level": 0.93,
-        "trough_low": 1.04,
-        "stable_sessions": 4,
-        "stable_bars": 5,
-        "near_support": false,
-        "distance_pct": 59.59,
-        "tests": 0,
-        "false_breakdown": false,
-        "holding": true
-      },
-      "technical": {
-        "rsi": 49.49,
-        "rsi_prev": 41.65,
-        "rsi_oversold_recent": true,
-        "rsi_turning_up": true,
-        "ema9": 1.3771,
-        "ema20": 1.4488,
-        "ema50": 1.6708,
-        "ema20_reclaim": true,
-        "ema20_rising": false,
-        "ema50_reclaim": false,
-        "macd": -0.09188,
-        "macd_signal": -0.08927,
-        "macd_hist": -0.00261,
-        "macd_hist_prev": -0.01939,
-        "macd_cross": false,
-        "macd_improving": true,
-        "rvol": 1.98,
-        "volume_ratio": 1.98,
-        "body_pct": 12.01,
-        "volume_confirm": true,
-        "positive_confirmations": 3,
-        "vwap": 1.2605,
-        "vwap_reclaim": true,
-        "volume_ok": false,
-        "volume_mode": "none",
-        "rsi_recovery_signal": true,
-        "rsi_min_since_peak": 31.38,
-        "rsi_min_intraday": 19.7,
-        "higher_low": false,
-        "no_new_low": true,
-        "stable_bars": 5,
-        "lower_high_level": 1.71
-      },
-      "signal_flags": {
-        "near_base": false,
-        "pattern": true,
-        "stable": true,
-        "rsi": true,
-        "volume": false,
-        "ema20": true,
-        "vwap": true,
-        "macd": true,
-        "catalyst": false
-      },
-      "points": {
-        "near_base": 0,
-        "pattern": 15,
-        "stable": 15,
-        "rsi": 10,
-        "volume": 0,
-        "ema20": 10,
-        "vwap": 5,
-        "macd": 5,
-        "catalyst": 0
-      },
-      "pattern": {
-        "type": "قاع مزدوج (Double Bottom)",
-        "detail": "قاعان عند 1.49 و1.52 (فارق أقل من 5%)",
-        "level": 1.5201,
-        "neckline": 1.6199,
-        "bars": 3
-      },
-      "chart_levels": {
-        "support": 0.93,
-        "neckline": 1.6199,
-        "resistance": 1.71,
-        "prior_high": 1.88
-      },
-      "plan": {
-        "entry_price": 1.4842,
-        "entry": 1.4842,
-        "entry_low": 1.04,
-        "entry_high": 1.4842,
-        "stop_loss": 0.9114,
-        "stop": 0.9114,
-        "stop_basis": "أدنى قاع تشكّل بعد القمة −2%",
-        "stop_pct": -38.6,
-        "target_1": 1.71,
-        "target_2": 1.88,
-        "tp1_basis": "آخر Lower High",
-        "targets": [
-          1.71,
-          1.88
-        ],
-        "targets_detail": [
-          {
-            "price": 1.71,
-            "gain_pct": 15.2
-          },
-          {
-            "price": 1.88,
-            "gain_pct": 26.7
-          }
-        ],
-        "final_100_target": 1.88,
-        "ready": false
-      },
-      "status": "شبه جاهز",
-      "ready": false,
-      "semi_ready": true,
-      "news": {
-        "warnings": [],
-        "catalysts": [],
-        "temp_excluded": false,
-        "headlines_count": 5,
-        "earnings_dates_count": 0
-      },
-      "ticker": "FABC",
-      "computed_at": "2026-12-23T18:48:08.099070+00:00",
-      "float_status": "bound",
-      "technical_4h": {
-        "rsi": 54.25,
-        "rsi_prev": 57.55,
-        "rsi_oversold_recent": true,
-        "rsi_turning_up": false,
-        "ema9": 1.3567,
-        "ema20": 1.3492,
-        "ema50": 1.4482,
-        "ema20_reclaim": true,
-        "ema20_rising": true,
-        "ema50_reclaim": true,
-        "macd": -0.02469,
-        "macd_signal": -0.06489,
-        "macd_hist": 0.0402,
-        "macd_hist_prev": 0.03398,
-        "macd_cross": false,
-        "macd_improving": true,
-        "rvol": 2.11,
-        "volume_ratio": 2.11,
-        "body_pct": 5.47,
-        "volume_confirm": true,
-        "positive_confirmations": 4
-      },
-      "technical_1h": {
-        "rsi": 63.55,
-        "rsi_prev": 61.93,
-        "rsi_oversold_recent": false,
-        "rsi_turning_up": true,
-        "ema9": 1.4298,
-        "ema20": 1.3653,
-        "ema50": 1.2717,
-        "ema20_reclaim": true,
-        "ema20_rising": true,
-        "ema50_reclaim": true,
-        "macd": 0.06871,
-        "macd_signal": 0.05423,
-        "macd_hist": 0.01448,
-        "macd_hist_prev": 0.01589,
-        "macd_cross": false,
-        "macd_improving": false,
-        "rvol": 0.18,
-        "volume_ratio": 0.18,
-        "body_pct": 2.21,
-        "volume_confirm": false,
-        "positive_confirmations": 3
-      },
-      "chart": [
-        {
-          "date": "2026-11-10",
-          "open": 1.71,
-          "high": 1.72,
-          "low": 1.55,
-          "close": 1.66,
-          "volume": 76100,
-          "rsi": null
-        },
-        {
-          "date": "2026-11-11",
-          "open": 1.67,
-          "high": 1.85,
-          "low": 1.67,
-          "close": 1.78,
-          "volume": 100900,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-12",
-          "open": 1.77,
-          "high": 1.78,
-          "low": 1.65,
-          "close": 1.66,
-          "volume": 41000,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-13",
-          "open": 1.66,
-          "high": 1.72,
-          "low": 1.61,
-          "close": 1.61,
-          "volume": 22800,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-16",
-          "open": 1.55,
-          "high": 1.64,
-          "low": 1.55,
-          "close": 1.57,
-          "volume": 37800,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-17",
-          "open": 1.57,
-          "high": 1.57,
-          "low": 1.41,
-          "close": 1.42,
-          "volume": 47700,
-          "rsi": null,
-          "swing_low": true
-        },
-        {
-          "date": "2026-11-18",
-          "open": 1.41,
-          "high": 1.54,
-          "low": 1.41,
-          "close": 1.46,
-          "volume": 33100,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-19",
-          "open": 1.45,
-          "high": 1.5,
-          "low": 1.13,
-          "close": 1.16,
-          "volume": 296400,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-20",
-          "open": 1.16,
-          "high": 1.19,
-          "low": 0.93,
-          "close": 1.02,
-          "volume": 211000,
-          "rsi": null,
-          "swing_low": true
-        },
-        {
-          "date": "2026-11-23",
-          "open": 1.07,
-          "high": 1.29,
-          "low": 1.07,
-          "close": 1.18,
-          "volume": 128400,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-24",
-          "open": 1.13,
-          "high": 1.28,
-          "low": 1.09,
-          "close": 1.19,
-          "volume": 121200,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-25",
-          "open": 1.16,
-          "high": 1.23,
-          "low": 1.07,
-          "close": 1.23,
-          "volume": 42700,
-          "rsi": null,
-          "swing_low": true
-        },
-        {
-          "date": "2026-11-27",
-          "open": 1.26,
-          "high": 1.31,
-          "low": 1.25,
-          "close": 1.3,
-          "volume": 70600,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-30",
-          "open": 1.34,
-          "high": 1.51,
-          "low": 1.27,
-          "close": 1.5,
-          "volume": 87000,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-01",
-          "open": 1.5,
-          "high": 1.72,
-          "low": 1.5,
-          "close": 1.62,
-          "volume": 95400,
-          "rsi": 48.72,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-02",
-          "open": 1.57,
-          "high": 1.69,
-          "low": 1.56,
-          "close": 1.69,
-          "volume": 53800,
-          "rsi": 51.08,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-03",
-          "open": 1.64,
-          "high": 1.84,
-          "low": 1.63,
-          "close": 1.76,
-          "volume": 65300,
-          "rsi": 53.4,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-04",
-          "open": 1.78,
-          "high": 1.88,
-          "low": 1.69,
-          "close": 1.72,
-          "volume": 66200,
-          "rsi": 51.89,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-07",
-          "open": 1.67,
-          "high": 1.69,
-          "low": 1.58,
-          "close": 1.64,
-          "volume": 42800,
-          "rsi": 48.91,
-          "swing_low": true
-        },
-        {
-          "date": "2026-12-08",
-          "open": 1.68,
-          "high": 1.7,
-          "low": 1.58,
-          "close": 1.66,
-          "volume": 20100,
-          "rsi": 49.68,
-          "swing_low": true
-        },
-        {
-          "date": "2026-12-09",
-          "open": 1.65,
-          "high": 1.71,
-          "low": 1.58,
-          "close": 1.68,
-          "volume": 20700,
-          "rsi": 50.5,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-10",
-          "open": 1.62,
-          "high": 1.67,
-          "low": 1.54,
-          "close": 1.59,
-          "volume": 81600,
-          "rsi": 46.83,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-11",
-          "open": 1.65,
-          "high": 1.65,
-          "low": 1.52,
-          "close": 1.57,
-          "volume": 17300,
-          "rsi": 46.04,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-14",
-          "open": 1.58,
-          "high": 1.62,
-          "low": 1.49,
-          "close": 1.52,
-          "volume": 25600,
-          "rsi": 44.02,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-15",
-          "open": 1.53,
-          "high": 1.53,
-          "low": 1.26,
-          "close": 1.29,
-          "volume": 66700,
-          "rsi": 36.15,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-16",
-          "open": 1.27,
-          "high": 1.27,
-          "low": 1.04,
-          "close": 1.09,
-          "volume": 178900,
-          "rsi": 30.97,
-          "swing_low": true
-        },
-        {
-          "date": "2026-12-17",
-          "open": 1.12,
-          "high": 1.19,
-          "low": 1.09,
-          "close": 1.18,
-          "volume": 146500,
-          "rsi": 35.45,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-18",
-          "open": 1.18,
-          "high": 1.42,
-          "low": 1.18,
-          "close": 1.27,
-          "volume": 53900,
-          "rsi": 39.67,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-21",
-          "open": 1.31,
-          "high": 1.37,
-          "low": 1.23,
-          "close": 1.3,
-          "volume": 120500,
-          "rsi": 41.06,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-23",
-          "open": 1.325,
-          "high": 1.62,
-          "low": 1.325,
-          "close": 1.4842,
-          "volume": 148658,
-          "rsi": 48.81
-        }
-      ],
-      "discovered_at": "2026-12-17T03:41:33.226369+00:00"
-    },
-    {
-      "price": 1.73,
+      "price": 1.75,
       "float": "≤ 1.8M",
       "float_exact": false,
       "float_source": "yahoo_outstanding",
@@ -796,7 +223,7 @@
       "readiness_score": 55,
       "days_since_peak": 5,
       "base_support": 1.75,
-      "distance_from_base_pct": -1.14,
+      "distance_from_base_pct": 0.0,
       "has_upcoming_catalyst": false,
       "catalyst_detail": "",
       "has_warning": false,
@@ -804,19 +231,19 @@
       "pattern_type": "قاع مزدوج (Double Bottom)",
       "pattern_detail": {
         "type": "قاع مزدوج (Double Bottom)",
-        "detail": "قاعان عند 2.08 و2.14 (فارق أقل من 5%)",
-        "level": 2.1386,
-        "neckline": 2.3,
-        "bars": 4
+        "detail": "قاعان عند 2.05 و2.08 (فارق أقل من 5%)",
+        "level": 2.0804,
+        "neckline": 2.1999,
+        "bars": 2
       },
       "indicators": {
-        "rsi": 33.76,
+        "rsi": 33.81,
         "rsi_prev": 34.59,
-        "ema9": 2.3956,
-        "ema20": 3.2855,
-        "vwap": 1.7217,
-        "rvol": 0.01,
-        "macd_hist": 1.00794
+        "ema9": 2.3996,
+        "ema20": 3.2875,
+        "vwap": 1.7331,
+        "rvol": 0.02,
+        "macd_hist": 1.00932
       },
       "checklist": [
         {
@@ -824,7 +251,7 @@
           "rule": "قريب من منطقة القاع (أقل من 15%)",
           "points": 20,
           "status": true,
-          "note": "البعد الحالي عن القاع -1.1%"
+          "note": "البعد الحالي عن القاع 0.0%"
         },
         {
           "key": "pattern",
@@ -888,7 +315,7 @@
       "prior_rally_pct": 454.29,
       "surge_pct": 454.29,
       "max_drawdown_pct": 82.99,
-      "drawdown_pct": 82.16,
+      "drawdown_pct": 81.96,
       "float_shares": 1760351,
       "support": {
         "level": 1.75,
@@ -896,39 +323,39 @@
         "stable_sessions": 0,
         "stable_bars": 1,
         "near_support": true,
-        "distance_pct": -1.14,
+        "distance_pct": 0.0,
         "tests": 1,
         "false_breakdown": false,
         "holding": true
       },
       "technical": {
-        "rsi": 33.76,
+        "rsi": 33.81,
         "rsi_prev": 34.59,
         "rsi_oversold_recent": true,
         "rsi_turning_up": false,
-        "ema9": 2.3956,
-        "ema20": 3.2855,
-        "ema50": 14.5195,
+        "ema9": 2.3996,
+        "ema20": 3.2875,
+        "ema50": 14.5441,
         "ema20_reclaim": false,
         "ema20_rising": false,
         "ema50_reclaim": false,
-        "macd": -2.43879,
+        "macd": -2.43741,
         "macd_signal": -3.44673,
-        "macd_hist": 1.00794,
-        "macd_hist_prev": 1.13907,
+        "macd_hist": 1.00932,
+        "macd_hist_prev": 1.13918,
         "macd_cross": false,
         "macd_improving": false,
-        "rvol": 0.01,
-        "volume_ratio": 0.01,
-        "body_pct": 2.81,
+        "rvol": 0.02,
+        "volume_ratio": 0.02,
+        "body_pct": 1.69,
         "volume_confirm": false,
         "positive_confirmations": 0,
-        "vwap": 1.7217,
+        "vwap": 1.7331,
         "vwap_reclaim": true,
         "volume_ok": true,
         "volume_mode": "dry",
         "rsi_recovery_signal": false,
-        "rsi_min_since_peak": 33.76,
+        "rsi_min_since_peak": 33.81,
         "rsi_min_intraday": 30.2,
         "higher_low": false,
         "no_new_low": false,
@@ -959,26 +386,26 @@
       },
       "pattern": {
         "type": "قاع مزدوج (Double Bottom)",
-        "detail": "قاعان عند 2.08 و2.14 (فارق أقل من 5%)",
-        "level": 2.1386,
-        "neckline": 2.3,
-        "bars": 4
+        "detail": "قاعان عند 2.05 و2.08 (فارق أقل من 5%)",
+        "level": 2.0804,
+        "neckline": 2.1999,
+        "bars": 2
       },
       "chart_levels": {
         "support": 1.75,
-        "neckline": 2.3,
+        "neckline": 2.1999,
         "resistance": 7.67,
         "prior_high": 9.7
       },
       "plan": {
-        "entry_price": 1.73,
-        "entry": 1.73,
+        "entry_price": 1.75,
+        "entry": 1.75,
         "entry_low": 1.65,
-        "entry_high": 1.73,
+        "entry_high": 1.75,
         "stop_loss": 1.617,
         "stop": 1.617,
         "stop_basis": "القاع (Base Support) −2%",
-        "stop_pct": -6.5,
+        "stop_pct": -7.6,
         "target_1": 7.67,
         "target_2": 9.7,
         "tp1_basis": "آخر Lower High",
@@ -989,11 +416,11 @@
         "targets_detail": [
           {
             "price": 7.67,
-            "gain_pct": 343.4
+            "gain_pct": 338.3
           },
           {
             "price": 9.7,
-            "gain_pct": 460.7
+            "gain_pct": 454.3
           }
         ],
         "final_100_target": 9.7,
@@ -1010,51 +437,51 @@
         "earnings_dates_count": 0
       },
       "ticker": "NWGL",
-      "computed_at": "2026-12-23T18:48:08.099070+00:00",
+      "computed_at": "2026-12-23T21:08:04.438092+00:00",
       "float_status": "bound",
       "technical_4h": {
-        "rsi": 45.04,
-        "rsi_prev": 44.46,
+        "rsi": 45.3,
+        "rsi_prev": 45.29,
         "rsi_oversold_recent": false,
         "rsi_turning_up": true,
-        "ema9": 1.9945,
-        "ema20": 2.3128,
-        "ema50": 2.4,
+        "ema9": 1.9346,
+        "ema20": 2.2552,
+        "ema50": 2.3812,
         "ema20_reclaim": false,
         "ema20_rising": false,
         "ema50_reclaim": false,
-        "macd": -0.26071,
-        "macd_signal": -0.11855,
-        "macd_hist": -0.14216,
-        "macd_hist_prev": -0.15935,
+        "macd": -0.27762,
+        "macd_signal": -0.15377,
+        "macd_hist": -0.12386,
+        "macd_hist_prev": -0.14246,
         "macd_cross": false,
         "macd_improving": true,
         "rvol": 0.0,
         "volume_ratio": 0.0,
-        "body_pct": 3.59,
+        "body_pct": 4.91,
         "volume_confirm": false,
         "positive_confirmations": 2
       },
       "technical_1h": {
-        "rsi": 23.91,
-        "rsi_prev": 22.77,
+        "rsi": 19.47,
+        "rsi_prev": 19.35,
         "rsi_oversold_recent": true,
         "rsi_turning_up": true,
-        "ema9": 1.7837,
-        "ema20": 1.9341,
-        "ema50": 2.1765,
+        "ema9": 1.7587,
+        "ema20": 1.8968,
+        "ema50": 2.1543,
         "ema20_reclaim": false,
         "ema20_rising": false,
         "ema50_reclaim": false,
-        "macd": -0.17493,
-        "macd_signal": -0.16331,
-        "macd_hist": -0.01162,
-        "macd_hist_prev": -0.0187,
-        "macd_cross": false,
+        "macd": -0.17028,
+        "macd_signal": -0.17068,
+        "macd_hist": 0.0004,
+        "macd_hist_prev": -0.00456,
+        "macd_cross": true,
         "macd_improving": true,
-        "rvol": 0.13,
-        "volume_ratio": 0.13,
-        "body_pct": 0.58,
+        "rvol": 0.19,
+        "volume_ratio": 0.19,
+        "body_pct": 4.91,
         "volume_confirm": false,
         "positive_confirmations": 2
       },
@@ -1351,591 +778,17 @@
         {
           "date": "2026-12-23",
           "open": 1.78,
-          "high": 1.785,
+          "high": 1.7993,
           "low": 1.65,
-          "close": 1.73,
-          "volume": 53952,
-          "rsi": 42.94
+          "close": 1.75,
+          "volume": 68440,
+          "rsi": 43.09
         }
       ],
       "discovered_at": "2026-12-22T04:36:28.991144+00:00"
     },
     {
-      "price": 3.83,
-      "float": "≤ 5.1M",
-      "float_exact": false,
-      "float_source": "yahoo_outstanding",
-      "shares_outstanding": 5119110,
-      "stage": "قيد المتابعة",
-      "readiness_score": 50,
-      "days_since_peak": 6,
-      "base_support": 1.381,
-      "distance_from_base_pct": 177.34,
-      "has_upcoming_catalyst": false,
-      "catalyst_detail": "",
-      "has_warning": false,
-      "warning_detail": "",
-      "pattern_type": "قاع مزدوج (Double Bottom)",
-      "pattern_detail": {
-        "type": "قاع مزدوج (Double Bottom)",
-        "detail": "قاعان عند 1.46 و1.51 (فارق أقل من 5%)",
-        "level": 1.5101,
-        "neckline": 1.6786,
-        "bars": 2
-      },
-      "indicators": {
-        "rsi": 48.62,
-        "rsi_prev": 44.79,
-        "ema9": 3.7386,
-        "ema20": 3.8463,
-        "vwap": 3.4723,
-        "rvol": 0.01,
-        "macd_hist": 0.13605
-      },
-      "checklist": [
-        {
-          "key": "near_base",
-          "rule": "قريب من منطقة القاع (أقل من 15%)",
-          "points": 20,
-          "status": false,
-          "note": "البعد الحالي عن القاع 177.3% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
-        },
-        {
-          "key": "pattern",
-          "rule": "قاع مزدوج (Double Bottom)",
-          "points": 15,
-          "status": true
-        },
-        {
-          "key": "stable",
-          "rule": "ثبات الدعم لـ 6 جلسات",
-          "points": 15,
-          "status": true
-        },
-        {
-          "key": "rsi",
-          "rule": "RSI يتحسن من التشبع البيعي",
-          "points": 10,
-          "status": false
-        },
-        {
-          "key": "volume",
-          "rule": "جفاف البيع وهدوء الفوليوم (RVOL <= 0.8x)",
-          "points": 10,
-          "status": true
-        },
-        {
-          "key": "ema20",
-          "rule": "استعادة EMA20 (الإغلاق فوق المتوسط)",
-          "points": 10,
-          "status": false
-        },
-        {
-          "key": "vwap",
-          "rule": "السعر فوق VWAP",
-          "points": 5,
-          "status": true
-        },
-        {
-          "key": "macd",
-          "rule": "تحسن MACD Histogram",
-          "points": 5,
-          "status": true
-        },
-        {
-          "key": "catalyst",
-          "rule": "محفز مستقبلي قادم",
-          "points": 10,
-          "status": false
-        }
-      ],
-      "missing_conditions": [
-        "السعر بعيد عن منطقة القاع (أكثر من 15%)",
-        "RSI لم يبدأ التحسن من منطقة التشبع البيعي بعد",
-        "السعر لم يستعد EMA20 بعد",
-        "لا يوجد محفز مستقبلي معروف خلال 7–30 يومًا"
-      ],
-      "event_date": "2026-12-14",
-      "event_price": 2.37,
-      "prior_base": 1.381,
-      "prior_high": 6.46,
-      "prior_rally_pct": 367.78,
-      "surge_pct": 367.78,
-      "max_drawdown_pct": 78.17,
-      "drawdown_pct": 40.71,
-      "float_shares": 5119110,
-      "support": {
-        "level": 1.381,
-        "trough_low": 1.41,
-        "stable_sessions": 5,
-        "stable_bars": 6,
-        "near_support": false,
-        "distance_pct": 177.34,
-        "tests": 1,
-        "false_breakdown": false,
-        "holding": true
-      },
-      "technical": {
-        "rsi": 48.62,
-        "rsi_prev": 44.79,
-        "rsi_oversold_recent": true,
-        "rsi_turning_up": true,
-        "ema9": 3.7386,
-        "ema20": 3.8463,
-        "ema50": 5.0791,
-        "ema20_reclaim": false,
-        "ema20_rising": true,
-        "ema50_reclaim": false,
-        "macd": -0.26542,
-        "macd_signal": -0.40147,
-        "macd_hist": 0.13605,
-        "macd_hist_prev": 0.139,
-        "macd_cross": false,
-        "macd_improving": false,
-        "rvol": 0.01,
-        "volume_ratio": 0.01,
-        "body_pct": 1.86,
-        "volume_confirm": false,
-        "positive_confirmations": 1,
-        "vwap": 3.4723,
-        "vwap_reclaim": true,
-        "volume_ok": true,
-        "volume_mode": "dry",
-        "rsi_recovery_signal": false,
-        "rsi_min_since_peak": 35.5,
-        "rsi_min_intraday": 37.98,
-        "higher_low": false,
-        "no_new_low": true,
-        "stable_bars": 6,
-        "lower_high_level": null
-      },
-      "signal_flags": {
-        "near_base": false,
-        "pattern": true,
-        "stable": true,
-        "rsi": false,
-        "volume": true,
-        "ema20": false,
-        "vwap": true,
-        "macd": true,
-        "catalyst": false
-      },
-      "points": {
-        "near_base": 0,
-        "pattern": 15,
-        "stable": 15,
-        "rsi": 0,
-        "volume": 10,
-        "ema20": 0,
-        "vwap": 5,
-        "macd": 5,
-        "catalyst": 0
-      },
-      "pattern": {
-        "type": "قاع مزدوج (Double Bottom)",
-        "detail": "قاعان عند 1.46 و1.51 (فارق أقل من 5%)",
-        "level": 1.5101,
-        "neckline": 1.6786,
-        "bars": 2
-      },
-      "chart_levels": {
-        "support": 1.381,
-        "neckline": 1.6786,
-        "resistance": null,
-        "prior_high": 6.46
-      },
-      "plan": {
-        "entry_price": 3.83,
-        "entry": 3.83,
-        "entry_low": 1.41,
-        "entry_high": 3.83,
-        "stop_loss": 1.3534,
-        "stop": 1.3534,
-        "stop_basis": "أدنى قاع تشكّل بعد القمة −2%",
-        "stop_pct": -64.7,
-        "target_1": 6.46,
-        "target_2": 6.783,
-        "tp1_basis": "فيبوناتشي 38.2%",
-        "targets": [
-          6.46,
-          6.783
-        ],
-        "targets_detail": [
-          {
-            "price": 6.46,
-            "gain_pct": 68.7
-          },
-          {
-            "price": 6.783,
-            "gain_pct": 77.1
-          }
-        ],
-        "final_100_target": 6.46,
-        "ready": false
-      },
-      "status": "قيد المتابعة",
-      "ready": false,
-      "semi_ready": false,
-      "news": {
-        "warnings": [],
-        "catalysts": [],
-        "temp_excluded": false,
-        "headlines_count": 2,
-        "earnings_dates_count": 0
-      },
-      "ticker": "YAAS",
-      "computed_at": "2026-12-23T18:48:08.099070+00:00",
-      "float_status": "bound",
-      "technical_4h": {
-        "rsi": 55.52,
-        "rsi_prev": 55.63,
-        "rsi_oversold_recent": false,
-        "rsi_turning_up": false,
-        "ema9": 3.822,
-        "ema20": 3.6746,
-        "ema50": 3.0404,
-        "ema20_reclaim": true,
-        "ema20_rising": true,
-        "ema50_reclaim": true,
-        "macd": 0.28962,
-        "macd_signal": 0.41441,
-        "macd_hist": -0.12479,
-        "macd_hist_prev": -0.13416,
-        "macd_cross": false,
-        "macd_improving": true,
-        "rvol": 0.01,
-        "volume_ratio": 0.01,
-        "body_pct": 0.52,
-        "volume_confirm": false,
-        "positive_confirmations": 3
-      },
-      "technical_1h": {
-        "rsi": 48.14,
-        "rsi_prev": 47.47,
-        "rsi_oversold_recent": false,
-        "rsi_turning_up": true,
-        "ema9": 3.7933,
-        "ema20": 3.8644,
-        "ema50": 4.0715,
-        "ema20_reclaim": false,
-        "ema20_rising": false,
-        "ema50_reclaim": false,
-        "macd": -0.12081,
-        "macd_signal": -0.16404,
-        "macd_hist": 0.04324,
-        "macd_hist_prev": 0.04127,
-        "macd_cross": false,
-        "macd_improving": true,
-        "rvol": 0.04,
-        "volume_ratio": 0.04,
-        "body_pct": 0.79,
-        "volume_confirm": false,
-        "positive_confirmations": 2
-      },
-      "chart": [
-        {
-          "date": "2026-11-10",
-          "open": 4.536,
-          "high": 4.644,
-          "low": 4.41,
-          "close": 4.434,
-          "volume": 2883,
-          "rsi": null
-        },
-        {
-          "date": "2026-11-11",
-          "open": 4.44,
-          "high": 4.68,
-          "low": 4.44,
-          "close": 4.488,
-          "volume": 917,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-12",
-          "open": 4.434,
-          "high": 4.68,
-          "low": 4.266,
-          "close": 4.68,
-          "volume": 2467,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-13",
-          "open": 4.44,
-          "high": 4.92,
-          "low": 4.26,
-          "close": 4.86,
-          "volume": 2417,
-          "rsi": null,
-          "swing_low": true
-        },
-        {
-          "date": "2026-11-16",
-          "open": 4.56,
-          "high": 5.082,
-          "low": 4.56,
-          "close": 5.082,
-          "volume": 1167,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-17",
-          "open": 4.74,
-          "high": 4.86,
-          "low": 4.2,
-          "close": 4.62,
-          "volume": 3517,
-          "rsi": null,
-          "swing_low": true
-        },
-        {
-          "date": "2026-11-18",
-          "open": 4.446,
-          "high": 4.62,
-          "low": 4.26,
-          "close": 4.476,
-          "volume": 5967,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-19",
-          "open": 4.29,
-          "high": 4.692,
-          "low": 4.2,
-          "close": 4.2,
-          "volume": 3117,
-          "rsi": null,
-          "swing_low": true
-        },
-        {
-          "date": "2026-11-20",
-          "open": 4.284,
-          "high": 4.5,
-          "low": 4.2,
-          "close": 4.2,
-          "volume": 1217,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-23",
-          "open": 4.182,
-          "high": 4.26,
-          "low": 4.08,
-          "close": 4.11,
-          "volume": 3067,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-24",
-          "open": 3.726,
-          "high": 4.2,
-          "low": 3.708,
-          "close": 4.146,
-          "volume": 6267,
-          "rsi": null,
-          "swing_low": true
-        },
-        {
-          "date": "2026-11-25",
-          "open": 4.194,
-          "high": 4.59,
-          "low": 4.08,
-          "close": 4.218,
-          "volume": 4583,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-27",
-          "open": 3.701,
-          "high": 3.701,
-          "low": 3.64,
-          "close": 3.7,
-          "volume": 4100,
-          "rsi": null,
-          "swing_low": true
-        },
-        {
-          "date": "2026-11-30",
-          "open": 3.75,
-          "high": 4.286,
-          "low": 3.75,
-          "close": 3.95,
-          "volume": 13700,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-01",
-          "open": 4.29,
-          "high": 5.08,
-          "low": 4.12,
-          "close": 5.08,
-          "volume": 20700,
-          "rsi": 58.91,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-02",
-          "open": 4.71,
-          "high": 5.12,
-          "low": 4.55,
-          "close": 4.8,
-          "volume": 4100,
-          "rsi": 54.39,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-03",
-          "open": 4.73,
-          "high": 5.02,
-          "low": 3.79,
-          "close": 4.485,
-          "volume": 7300,
-          "rsi": 49.76,
-          "swing_low": true
-        },
-        {
-          "date": "2026-12-04",
-          "open": 4.48,
-          "high": 4.62,
-          "low": 4.28,
-          "close": 4.35,
-          "volume": 4100,
-          "rsi": 47.88,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-07",
-          "open": 4.4,
-          "high": 5.03,
-          "low": 4.25,
-          "close": 4.6,
-          "volume": 24700,
-          "rsi": 51.53,
-          "swing_low": true
-        },
-        {
-          "date": "2026-12-08",
-          "open": 4.45,
-          "high": 4.9,
-          "low": 4.28,
-          "close": 4.6,
-          "volume": 10500,
-          "rsi": 51.53,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-09",
-          "open": 4.97,
-          "high": 5.019,
-          "low": 1.775,
-          "close": 1.81,
-          "volume": 399400,
-          "rsi": 27.02,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-10",
-          "open": 1.72,
-          "high": 1.73,
-          "low": 1.381,
-          "close": 1.43,
-          "volume": 109400,
-          "rsi": 25.26,
-          "swing_low": true
-        },
-        {
-          "date": "2026-12-11",
-          "open": 1.51,
-          "high": 2.15,
-          "low": 1.445,
-          "close": 1.65,
-          "volume": 722200,
-          "rsi": 28.18,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-14",
-          "open": 1.61,
-          "high": 6.46,
-          "low": 1.562,
-          "close": 2.37,
-          "volume": 44751600,
-          "rsi": 36.87,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-15",
-          "open": 1.73,
-          "high": 4.95,
-          "low": 1.41,
-          "close": 3.9,
-          "volume": 29622100,
-          "rsi": 50.57,
-          "swing_low": true
-        },
-        {
-          "date": "2026-12-16",
-          "open": 4.1,
-          "high": 4.27,
-          "low": 3.5,
-          "close": 4.12,
-          "volume": 938800,
-          "rsi": 52.17,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-17",
-          "open": 4.35,
-          "high": 5.048,
-          "low": 3.7,
-          "close": 4.92,
-          "volume": 534600,
-          "rsi": 57.57,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-18",
-          "open": 4.95,
-          "high": 5.7,
-          "low": 4.51,
-          "close": 4.51,
-          "volume": 294700,
-          "rsi": 54.19,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-21",
-          "open": 4.65,
-          "high": 4.8,
-          "low": 3.235,
-          "close": 3.29,
-          "volume": 235700,
-          "rsi": 45.62,
-          "swing_low": true
-        },
-        {
-          "date": "2026-12-23",
-          "open": 3.76,
-          "high": 3.9499,
-          "low": 3.6901,
-          "close": 3.83,
-          "volume": 41601,
-          "rsi": 49.43
-        }
-      ],
-      "discovered_at": "2026-12-16T20:53:05.405025+00:00"
-    },
-    {
-      "price": 1.678,
+      "price": 1.63,
       "float": "≤ 1.8M",
       "float_exact": false,
       "float_source": "yahoo_outstanding",
@@ -1944,7 +797,7 @@
       "readiness_score": 50,
       "days_since_peak": 13,
       "base_support": 1.33,
-      "distance_from_base_pct": 26.17,
+      "distance_from_base_pct": 22.56,
       "has_upcoming_catalyst": false,
       "catalyst_detail": "",
       "has_warning": false,
@@ -1958,13 +811,13 @@
         "bars": 2
       },
       "indicators": {
-        "rsi": 43.16,
-        "rsi_prev": 41.45,
-        "ema9": 1.6473,
-        "ema20": 1.8019,
+        "rsi": 41.96,
+        "rsi_prev": 41.44,
+        "ema9": 1.6377,
+        "ema20": 1.7973,
         "vwap": 1.5604,
         "rvol": 0.02,
-        "macd_hist": 0.06204
+        "macd_hist": 0.05898
       },
       "checklist": [
         {
@@ -1972,7 +825,7 @@
           "rule": "قريب من منطقة القاع (أقل من 15%)",
           "points": 20,
           "status": false,
-          "note": "البعد الحالي عن القاع 26.2% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
+          "note": "البعد الحالي عن القاع 22.6% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
         },
         {
           "key": "pattern",
@@ -2036,7 +889,7 @@
       "prior_rally_pct": 143.61,
       "surge_pct": 143.61,
       "max_drawdown_pct": 55.56,
-      "drawdown_pct": 48.21,
+      "drawdown_pct": 49.69,
       "float_shares": 1820006,
       "support": {
         "level": 1.33,
@@ -2044,31 +897,31 @@
         "stable_sessions": 7,
         "stable_bars": 8,
         "near_support": false,
-        "distance_pct": 26.17,
+        "distance_pct": 22.56,
         "tests": 3,
         "false_breakdown": false,
         "holding": true
       },
       "technical": {
-        "rsi": 43.16,
-        "rsi_prev": 41.45,
+        "rsi": 41.96,
+        "rsi_prev": 41.44,
         "rsi_oversold_recent": true,
         "rsi_turning_up": true,
-        "ema9": 1.6473,
-        "ema20": 1.8019,
-        "ema50": 2.7852,
+        "ema9": 1.6377,
+        "ema20": 1.7973,
+        "ema50": 2.7841,
         "ema20_reclaim": false,
         "ema20_rising": false,
         "ema50_reclaim": false,
-        "macd": -0.26909,
-        "macd_signal": -0.33113,
-        "macd_hist": 0.06204,
-        "macd_hist_prev": 0.05589,
+        "macd": -0.27292,
+        "macd_signal": -0.3319,
+        "macd_hist": 0.05898,
+        "macd_hist_prev": 0.0559,
         "macd_cross": false,
         "macd_improving": true,
         "rvol": 0.02,
         "volume_ratio": 0.02,
-        "body_pct": 8.12,
+        "body_pct": 5.03,
         "volume_confirm": false,
         "positive_confirmations": 2,
         "vwap": 1.5604,
@@ -2077,7 +930,7 @@
         "volume_mode": "dry",
         "rsi_recovery_signal": false,
         "rsi_min_since_peak": 37.89,
-        "rsi_min_intraday": 32.37,
+        "rsi_min_intraday": 32.38,
         "higher_low": false,
         "no_new_low": true,
         "stable_bars": 8,
@@ -2119,14 +972,14 @@
         "prior_high": 3.24
       },
       "plan": {
-        "entry_price": 1.678,
-        "entry": 1.678,
+        "entry_price": 1.63,
+        "entry": 1.63,
         "entry_low": 1.44,
-        "entry_high": 1.678,
+        "entry_high": 1.63,
         "stop_loss": 1.3034,
         "stop": 1.3034,
         "stop_basis": "أدنى قاع تشكّل بعد القمة −2%",
-        "stop_pct": -22.3,
+        "stop_pct": -20.0,
         "target_1": 2.535,
         "target_2": 3.24,
         "tp1_basis": "آخر Lower High",
@@ -2137,11 +990,11 @@
         "targets_detail": [
           {
             "price": 2.535,
-            "gain_pct": 51.1
+            "gain_pct": 55.5
           },
           {
             "price": 3.24,
-            "gain_pct": 93.1
+            "gain_pct": 98.8
           }
         ],
         "final_100_target": 3.24,
@@ -2158,53 +1011,53 @@
         "earnings_dates_count": 0
       },
       "ticker": "BIAF",
-      "computed_at": "2026-12-23T18:48:08.099070+00:00",
+      "computed_at": "2026-12-23T21:08:04.438092+00:00",
       "float_status": "bound",
       "technical_4h": {
-        "rsi": 55.59,
-        "rsi_prev": 48.23,
+        "rsi": 57.37,
+        "rsi_prev": 57.98,
         "rsi_oversold_recent": false,
-        "rsi_turning_up": true,
-        "ema9": 1.616,
-        "ema20": 1.6026,
-        "ema50": 1.6099,
+        "rsi_turning_up": false,
+        "ema9": 1.6208,
+        "ema20": 1.6006,
+        "ema50": 1.5783,
         "ema20_reclaim": true,
         "ema20_rising": true,
         "ema50_reclaim": true,
-        "macd": 0.00834,
-        "macd_signal": -0.00057,
-        "macd_hist": 0.00891,
-        "macd_hist_prev": 0.0049,
+        "macd": 0.02027,
+        "macd_signal": 0.01486,
+        "macd_hist": 0.00541,
+        "macd_hist_prev": 0.00421,
         "macd_cross": false,
         "macd_improving": true,
-        "rvol": 0.75,
-        "volume_ratio": 0.75,
-        "body_pct": 2.01,
+        "rvol": 0.19,
+        "volume_ratio": 0.19,
+        "body_pct": 0.3,
         "volume_confirm": false,
-        "positive_confirmations": 4
+        "positive_confirmations": 3
       },
       "technical_1h": {
-        "rsi": 59.51,
-        "rsi_prev": 58.04,
+        "rsi": 57.06,
+        "rsi_prev": 57.96,
         "rsi_oversold_recent": false,
-        "rsi_turning_up": true,
-        "ema9": 1.6351,
-        "ema20": 1.6194,
-        "ema50": 1.5964,
+        "rsi_turning_up": false,
+        "ema9": 1.6407,
+        "ema20": 1.6244,
+        "ema50": 1.5974,
         "ema20_reclaim": true,
         "ema20_rising": true,
         "ema50_reclaim": true,
-        "macd": 0.01774,
-        "macd_signal": 0.01577,
-        "macd_hist": 0.00197,
-        "macd_hist_prev": -0.00097,
-        "macd_cross": true,
+        "macd": 0.01913,
+        "macd_signal": 0.01766,
+        "macd_hist": 0.00146,
+        "macd_hist_prev": 0.00142,
+        "macd_cross": false,
         "macd_improving": true,
-        "rvol": 0.09,
-        "volume_ratio": 0.09,
-        "body_pct": 1.39,
+        "rvol": 0.47,
+        "volume_ratio": 0.47,
+        "body_pct": 0.3,
         "volume_confirm": false,
-        "positive_confirmations": 4
+        "positive_confirmations": 3
       },
       "chart": [
         {
@@ -2501,15 +1354,1163 @@
           "open": 1.552,
           "high": 1.6899,
           "low": 1.55,
-          "close": 1.678,
-          "volume": 56479,
-          "rsi": 43.17
+          "close": 1.63,
+          "volume": 70679,
+          "rsi": 41.78
         }
       ],
       "discovered_at": "2026-12-12T05:25:55.427078+00:00"
     },
     {
-      "price": 1.81,
+      "price": 1.38,
+      "float": "≤ 7.6M",
+      "float_exact": false,
+      "float_source": "yahoo_outstanding",
+      "shares_outstanding": 7591447,
+      "stage": "قيد المتابعة",
+      "readiness_score": 50,
+      "days_since_peak": 12,
+      "base_support": 0.93,
+      "distance_from_base_pct": 48.39,
+      "has_upcoming_catalyst": false,
+      "catalyst_detail": "",
+      "has_warning": false,
+      "warning_detail": "",
+      "pattern_type": "قاع مزدوج (Double Bottom)",
+      "pattern_detail": {
+        "type": "قاع مزدوج (Double Bottom)",
+        "detail": "قاعان عند 1.49 و1.52 (فارق أقل من 5%)",
+        "level": 1.5201,
+        "neckline": 1.6199,
+        "bars": 3
+      },
+      "indicators": {
+        "rsi": 45.34,
+        "rsi_prev": 41.65,
+        "ema9": 1.3562,
+        "ema20": 1.4389,
+        "vwap": 1.2635,
+        "rvol": 2.51,
+        "macd_hist": -0.00926
+      },
+      "checklist": [
+        {
+          "key": "near_base",
+          "rule": "قريب من منطقة القاع (أقل من 15%)",
+          "points": 20,
+          "status": false,
+          "note": "البعد الحالي عن القاع 48.4% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
+        },
+        {
+          "key": "pattern",
+          "rule": "قاع مزدوج (Double Bottom)",
+          "points": 15,
+          "status": true
+        },
+        {
+          "key": "stable",
+          "rule": "ثبات الدعم لـ 5 جلسات",
+          "points": 15,
+          "status": true
+        },
+        {
+          "key": "rsi",
+          "rule": "RSI يتحسن من التشبع البيعي",
+          "points": 10,
+          "status": true
+        },
+        {
+          "key": "volume",
+          "rule": "جفاف البيع وهدوء الفوليوم (RVOL <= 0.8x)",
+          "points": 10,
+          "status": false
+        },
+        {
+          "key": "ema20",
+          "rule": "استعادة EMA20 (الإغلاق فوق المتوسط)",
+          "points": 10,
+          "status": false
+        },
+        {
+          "key": "vwap",
+          "rule": "السعر فوق VWAP",
+          "points": 5,
+          "status": true
+        },
+        {
+          "key": "macd",
+          "rule": "تحسن MACD Histogram",
+          "points": 5,
+          "status": true
+        },
+        {
+          "key": "catalyst",
+          "rule": "محفز مستقبلي قادم",
+          "points": 10,
+          "status": false
+        }
+      ],
+      "missing_conditions": [
+        "السعر بعيد عن منطقة القاع (أكثر من 15%)",
+        "الفوليوم لم يجف بعد ولا يوجد زخم خفيف مبكر",
+        "السعر لم يستعد EMA20 بعد",
+        "لا يوجد محفز مستقبلي معروف خلال 7–30 يومًا"
+      ],
+      "event_date": "2026-12-04",
+      "event_price": 1.72,
+      "prior_base": 0.93,
+      "prior_high": 1.88,
+      "prior_rally_pct": 102.15,
+      "surge_pct": 102.15,
+      "max_drawdown_pct": 44.68,
+      "drawdown_pct": 26.6,
+      "float_shares": 7591447,
+      "support": {
+        "level": 0.93,
+        "trough_low": 1.04,
+        "stable_sessions": 4,
+        "stable_bars": 5,
+        "near_support": false,
+        "distance_pct": 48.39,
+        "tests": 0,
+        "false_breakdown": false,
+        "holding": true
+      },
+      "technical": {
+        "rsi": 45.34,
+        "rsi_prev": 41.65,
+        "rsi_oversold_recent": true,
+        "rsi_turning_up": true,
+        "ema9": 1.3562,
+        "ema20": 1.4389,
+        "ema50": 1.6658,
+        "ema20_reclaim": false,
+        "ema20_rising": false,
+        "ema50_reclaim": false,
+        "macd": -0.10018,
+        "macd_signal": -0.09092,
+        "macd_hist": -0.00926,
+        "macd_hist_prev": -0.01939,
+        "macd_cross": false,
+        "macd_improving": true,
+        "rvol": 2.51,
+        "volume_ratio": 2.51,
+        "body_pct": 4.15,
+        "volume_confirm": true,
+        "positive_confirmations": 3,
+        "vwap": 1.2635,
+        "vwap_reclaim": true,
+        "volume_ok": false,
+        "volume_mode": "none",
+        "rsi_recovery_signal": true,
+        "rsi_min_since_peak": 31.38,
+        "rsi_min_intraday": 20.71,
+        "higher_low": false,
+        "no_new_low": true,
+        "stable_bars": 5,
+        "lower_high_level": 1.71
+      },
+      "signal_flags": {
+        "near_base": false,
+        "pattern": true,
+        "stable": true,
+        "rsi": true,
+        "volume": false,
+        "ema20": false,
+        "vwap": true,
+        "macd": true,
+        "catalyst": false
+      },
+      "points": {
+        "near_base": 0,
+        "pattern": 15,
+        "stable": 15,
+        "rsi": 10,
+        "volume": 0,
+        "ema20": 0,
+        "vwap": 5,
+        "macd": 5,
+        "catalyst": 0
+      },
+      "pattern": {
+        "type": "قاع مزدوج (Double Bottom)",
+        "detail": "قاعان عند 1.49 و1.52 (فارق أقل من 5%)",
+        "level": 1.5201,
+        "neckline": 1.6199,
+        "bars": 3
+      },
+      "chart_levels": {
+        "support": 0.93,
+        "neckline": 1.6199,
+        "resistance": 1.71,
+        "prior_high": 1.88
+      },
+      "plan": {
+        "entry_price": 1.38,
+        "entry": 1.38,
+        "entry_low": 1.04,
+        "entry_high": 1.38,
+        "stop_loss": 0.9114,
+        "stop": 0.9114,
+        "stop_basis": "أدنى قاع تشكّل بعد القمة −2%",
+        "stop_pct": -34.0,
+        "target_1": 1.71,
+        "target_2": 1.88,
+        "tp1_basis": "آخر Lower High",
+        "targets": [
+          1.71,
+          1.88
+        ],
+        "targets_detail": [
+          {
+            "price": 1.71,
+            "gain_pct": 23.9
+          },
+          {
+            "price": 1.88,
+            "gain_pct": 36.2
+          }
+        ],
+        "final_100_target": 1.88,
+        "ready": false
+      },
+      "status": "قيد المتابعة",
+      "ready": false,
+      "semi_ready": false,
+      "news": {
+        "warnings": [],
+        "catalysts": [],
+        "temp_excluded": false,
+        "headlines_count": 5,
+        "earnings_dates_count": 0
+      },
+      "ticker": "FABC",
+      "computed_at": "2026-12-23T21:08:04.438092+00:00",
+      "float_status": "bound",
+      "technical_4h": {
+        "rsi": 47.59,
+        "rsi_prev": 48.73,
+        "rsi_oversold_recent": true,
+        "rsi_turning_up": false,
+        "ema9": 1.3406,
+        "ema20": 1.3373,
+        "ema50": 1.4167,
+        "ema20_reclaim": true,
+        "ema20_rising": true,
+        "ema50_reclaim": false,
+        "macd": -0.02056,
+        "macd_signal": -0.04888,
+        "macd_hist": 0.02832,
+        "macd_hist_prev": 0.03092,
+        "macd_cross": false,
+        "macd_improving": false,
+        "rvol": 0.32,
+        "volume_ratio": 0.32,
+        "body_pct": 3.0,
+        "volume_confirm": false,
+        "positive_confirmations": 1
+      },
+      "technical_1h": {
+        "rsi": 53.6,
+        "rsi_prev": 55.24,
+        "rsi_oversold_recent": false,
+        "rsi_turning_up": false,
+        "ema9": 1.4007,
+        "ema20": 1.364,
+        "ema50": 1.291,
+        "ema20_reclaim": false,
+        "ema20_rising": true,
+        "ema50_reclaim": true,
+        "macd": 0.04635,
+        "macd_signal": 0.04777,
+        "macd_hist": -0.00142,
+        "macd_hist_prev": 0.00514,
+        "macd_cross": false,
+        "macd_improving": false,
+        "rvol": 0.77,
+        "volume_ratio": 0.77,
+        "body_pct": 3.0,
+        "volume_confirm": false,
+        "positive_confirmations": 1
+      },
+      "chart": [
+        {
+          "date": "2026-11-10",
+          "open": 1.71,
+          "high": 1.72,
+          "low": 1.55,
+          "close": 1.66,
+          "volume": 76100,
+          "rsi": null
+        },
+        {
+          "date": "2026-11-11",
+          "open": 1.67,
+          "high": 1.85,
+          "low": 1.67,
+          "close": 1.78,
+          "volume": 100900,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-12",
+          "open": 1.77,
+          "high": 1.78,
+          "low": 1.65,
+          "close": 1.66,
+          "volume": 41000,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-13",
+          "open": 1.66,
+          "high": 1.72,
+          "low": 1.61,
+          "close": 1.61,
+          "volume": 22800,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-16",
+          "open": 1.55,
+          "high": 1.64,
+          "low": 1.55,
+          "close": 1.57,
+          "volume": 37800,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-17",
+          "open": 1.57,
+          "high": 1.57,
+          "low": 1.41,
+          "close": 1.42,
+          "volume": 47700,
+          "rsi": null,
+          "swing_low": true
+        },
+        {
+          "date": "2026-11-18",
+          "open": 1.41,
+          "high": 1.54,
+          "low": 1.41,
+          "close": 1.46,
+          "volume": 33100,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-19",
+          "open": 1.45,
+          "high": 1.5,
+          "low": 1.13,
+          "close": 1.16,
+          "volume": 296400,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-20",
+          "open": 1.16,
+          "high": 1.19,
+          "low": 0.93,
+          "close": 1.02,
+          "volume": 211000,
+          "rsi": null,
+          "swing_low": true
+        },
+        {
+          "date": "2026-11-23",
+          "open": 1.07,
+          "high": 1.29,
+          "low": 1.07,
+          "close": 1.18,
+          "volume": 128400,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-24",
+          "open": 1.13,
+          "high": 1.28,
+          "low": 1.09,
+          "close": 1.19,
+          "volume": 121200,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-25",
+          "open": 1.16,
+          "high": 1.23,
+          "low": 1.07,
+          "close": 1.23,
+          "volume": 42700,
+          "rsi": null,
+          "swing_low": true
+        },
+        {
+          "date": "2026-11-27",
+          "open": 1.26,
+          "high": 1.31,
+          "low": 1.25,
+          "close": 1.3,
+          "volume": 70600,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-30",
+          "open": 1.34,
+          "high": 1.51,
+          "low": 1.27,
+          "close": 1.5,
+          "volume": 87000,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-01",
+          "open": 1.5,
+          "high": 1.72,
+          "low": 1.5,
+          "close": 1.62,
+          "volume": 95400,
+          "rsi": 48.72,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-02",
+          "open": 1.57,
+          "high": 1.69,
+          "low": 1.56,
+          "close": 1.69,
+          "volume": 53800,
+          "rsi": 51.08,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-03",
+          "open": 1.64,
+          "high": 1.84,
+          "low": 1.63,
+          "close": 1.76,
+          "volume": 65300,
+          "rsi": 53.4,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1.78,
+          "high": 1.88,
+          "low": 1.69,
+          "close": 1.72,
+          "volume": 66200,
+          "rsi": 51.89,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1.67,
+          "high": 1.69,
+          "low": 1.58,
+          "close": 1.64,
+          "volume": 42800,
+          "rsi": 48.91,
+          "swing_low": true
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1.68,
+          "high": 1.7,
+          "low": 1.58,
+          "close": 1.66,
+          "volume": 20100,
+          "rsi": 49.68,
+          "swing_low": true
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1.65,
+          "high": 1.71,
+          "low": 1.58,
+          "close": 1.68,
+          "volume": 20700,
+          "rsi": 50.5,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1.62,
+          "high": 1.67,
+          "low": 1.54,
+          "close": 1.59,
+          "volume": 81600,
+          "rsi": 46.83,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1.65,
+          "high": 1.65,
+          "low": 1.52,
+          "close": 1.57,
+          "volume": 17300,
+          "rsi": 46.04,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1.58,
+          "high": 1.62,
+          "low": 1.49,
+          "close": 1.52,
+          "volume": 25600,
+          "rsi": 44.02,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1.53,
+          "high": 1.53,
+          "low": 1.26,
+          "close": 1.29,
+          "volume": 66700,
+          "rsi": 36.15,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1.27,
+          "high": 1.27,
+          "low": 1.04,
+          "close": 1.09,
+          "volume": 178900,
+          "rsi": 30.97,
+          "swing_low": true
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1.12,
+          "high": 1.19,
+          "low": 1.09,
+          "close": 1.18,
+          "volume": 146500,
+          "rsi": 35.45,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1.18,
+          "high": 1.42,
+          "low": 1.18,
+          "close": 1.27,
+          "volume": 53900,
+          "rsi": 39.67,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-21",
+          "open": 1.31,
+          "high": 1.37,
+          "low": 1.23,
+          "close": 1.3,
+          "volume": 120500,
+          "rsi": 41.06,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1.325,
+          "high": 1.62,
+          "low": 1.325,
+          "close": 1.38,
+          "volume": 188764,
+          "rsi": 44.7
+        }
+      ],
+      "discovered_at": "2026-12-17T03:41:33.226369+00:00"
+    },
+    {
+      "price": 3.77,
+      "float": "≤ 5.1M",
+      "float_exact": false,
+      "float_source": "yahoo_outstanding",
+      "shares_outstanding": 5119110,
+      "stage": "قيد المتابعة",
+      "readiness_score": 50,
+      "days_since_peak": 6,
+      "base_support": 1.381,
+      "distance_from_base_pct": 172.99,
+      "has_upcoming_catalyst": false,
+      "catalyst_detail": "",
+      "has_warning": false,
+      "warning_detail": "",
+      "pattern_type": "قاع مزدوج (Double Bottom)",
+      "pattern_detail": {
+        "type": "قاع مزدوج (Double Bottom)",
+        "detail": "قاعان عند 3.50 و3.51 (فارق أقل من 5%)",
+        "level": 3.51,
+        "neckline": 4.23,
+        "bars": 2
+      },
+      "indicators": {
+        "rsi": 48.22,
+        "rsi_prev": 44.79,
+        "ema9": 3.7266,
+        "ema20": 3.8406,
+        "vwap": 3.4724,
+        "rvol": 0.01,
+        "macd_hist": 0.13221
+      },
+      "checklist": [
+        {
+          "key": "near_base",
+          "rule": "قريب من منطقة القاع (أقل من 15%)",
+          "points": 20,
+          "status": false,
+          "note": "البعد الحالي عن القاع 173.0% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
+        },
+        {
+          "key": "pattern",
+          "rule": "قاع مزدوج (Double Bottom)",
+          "points": 15,
+          "status": true
+        },
+        {
+          "key": "stable",
+          "rule": "ثبات الدعم لـ 6 جلسات",
+          "points": 15,
+          "status": true
+        },
+        {
+          "key": "rsi",
+          "rule": "RSI يتحسن من التشبع البيعي",
+          "points": 10,
+          "status": false
+        },
+        {
+          "key": "volume",
+          "rule": "جفاف البيع وهدوء الفوليوم (RVOL <= 0.8x)",
+          "points": 10,
+          "status": true
+        },
+        {
+          "key": "ema20",
+          "rule": "استعادة EMA20 (الإغلاق فوق المتوسط)",
+          "points": 10,
+          "status": false
+        },
+        {
+          "key": "vwap",
+          "rule": "السعر فوق VWAP",
+          "points": 5,
+          "status": true
+        },
+        {
+          "key": "macd",
+          "rule": "تحسن MACD Histogram",
+          "points": 5,
+          "status": true
+        },
+        {
+          "key": "catalyst",
+          "rule": "محفز مستقبلي قادم",
+          "points": 10,
+          "status": false
+        }
+      ],
+      "missing_conditions": [
+        "السعر بعيد عن منطقة القاع (أكثر من 15%)",
+        "RSI لم يبدأ التحسن من منطقة التشبع البيعي بعد",
+        "السعر لم يستعد EMA20 بعد",
+        "لا يوجد محفز مستقبلي معروف خلال 7–30 يومًا"
+      ],
+      "event_date": "2026-12-14",
+      "event_price": 2.37,
+      "prior_base": 1.381,
+      "prior_high": 6.46,
+      "prior_rally_pct": 367.78,
+      "surge_pct": 367.78,
+      "max_drawdown_pct": 78.17,
+      "drawdown_pct": 41.64,
+      "float_shares": 5119110,
+      "support": {
+        "level": 1.381,
+        "trough_low": 1.41,
+        "stable_sessions": 5,
+        "stable_bars": 6,
+        "near_support": false,
+        "distance_pct": 172.99,
+        "tests": 1,
+        "false_breakdown": false,
+        "holding": true
+      },
+      "technical": {
+        "rsi": 48.22,
+        "rsi_prev": 44.79,
+        "rsi_oversold_recent": true,
+        "rsi_turning_up": true,
+        "ema9": 3.7266,
+        "ema20": 3.8406,
+        "ema50": 5.074,
+        "ema20_reclaim": false,
+        "ema20_rising": false,
+        "ema50_reclaim": false,
+        "macd": -0.27018,
+        "macd_signal": -0.40239,
+        "macd_hist": 0.13221,
+        "macd_hist_prev": 0.13899,
+        "macd_cross": false,
+        "macd_improving": false,
+        "rvol": 0.01,
+        "volume_ratio": 0.01,
+        "body_pct": 0.27,
+        "volume_confirm": false,
+        "positive_confirmations": 1,
+        "vwap": 3.4724,
+        "vwap_reclaim": true,
+        "volume_ok": true,
+        "volume_mode": "dry",
+        "rsi_recovery_signal": false,
+        "rsi_min_since_peak": 35.51,
+        "rsi_min_intraday": 37.98,
+        "higher_low": false,
+        "no_new_low": true,
+        "stable_bars": 6,
+        "lower_high_level": null
+      },
+      "signal_flags": {
+        "near_base": false,
+        "pattern": true,
+        "stable": true,
+        "rsi": false,
+        "volume": true,
+        "ema20": false,
+        "vwap": true,
+        "macd": true,
+        "catalyst": false
+      },
+      "points": {
+        "near_base": 0,
+        "pattern": 15,
+        "stable": 15,
+        "rsi": 0,
+        "volume": 10,
+        "ema20": 0,
+        "vwap": 5,
+        "macd": 5,
+        "catalyst": 0
+      },
+      "pattern": {
+        "type": "قاع مزدوج (Double Bottom)",
+        "detail": "قاعان عند 3.50 و3.51 (فارق أقل من 5%)",
+        "level": 3.51,
+        "neckline": 4.23,
+        "bars": 2
+      },
+      "chart_levels": {
+        "support": 1.381,
+        "neckline": 4.23,
+        "resistance": null,
+        "prior_high": 6.46
+      },
+      "plan": {
+        "entry_price": 3.77,
+        "entry": 3.77,
+        "entry_low": 1.41,
+        "entry_high": 3.77,
+        "stop_loss": 1.3534,
+        "stop": 1.3534,
+        "stop_basis": "أدنى قاع تشكّل بعد القمة −2%",
+        "stop_pct": -64.1,
+        "target_1": 6.46,
+        "target_2": 6.783,
+        "tp1_basis": "فيبوناتشي 38.2%",
+        "targets": [
+          6.46,
+          6.783
+        ],
+        "targets_detail": [
+          {
+            "price": 6.46,
+            "gain_pct": 71.4
+          },
+          {
+            "price": 6.783,
+            "gain_pct": 79.9
+          }
+        ],
+        "final_100_target": 6.46,
+        "ready": false
+      },
+      "status": "قيد المتابعة",
+      "ready": false,
+      "semi_ready": false,
+      "news": {
+        "warnings": [],
+        "catalysts": [],
+        "temp_excluded": false,
+        "headlines_count": 2,
+        "earnings_dates_count": 0
+      },
+      "ticker": "YAAS",
+      "computed_at": "2026-12-23T21:08:04.438092+00:00",
+      "float_status": "bound",
+      "technical_4h": {
+        "rsi": 55.81,
+        "rsi_prev": 57.55,
+        "rsi_oversold_recent": false,
+        "rsi_turning_up": false,
+        "ema9": 3.8257,
+        "ema20": 3.68,
+        "ema50": 3.003,
+        "ema20_reclaim": true,
+        "ema20_rising": true,
+        "ema50_reclaim": true,
+        "macd": 0.29136,
+        "macd_signal": 0.41536,
+        "macd_hist": -0.12401,
+        "macd_hist_prev": -0.12664,
+        "macd_cross": false,
+        "macd_improving": true,
+        "rvol": 0.0,
+        "volume_ratio": 0.0,
+        "body_pct": 1.05,
+        "volume_confirm": false,
+        "positive_confirmations": 3
+      },
+      "technical_1h": {
+        "rsi": 40.84,
+        "rsi_prev": 44.55,
+        "rsi_oversold_recent": true,
+        "rsi_turning_up": false,
+        "ema9": 3.8113,
+        "ema20": 3.8821,
+        "ema50": 4.1913,
+        "ema20_reclaim": false,
+        "ema20_rising": false,
+        "ema50_reclaim": false,
+        "macd": -0.13815,
+        "macd_signal": -0.19534,
+        "macd_hist": 0.0572,
+        "macd_hist_prev": 0.06501,
+        "macd_cross": false,
+        "macd_improving": false,
+        "rvol": 0.16,
+        "volume_ratio": 0.16,
+        "body_pct": 1.05,
+        "volume_confirm": false,
+        "positive_confirmations": 0
+      },
+      "chart": [
+        {
+          "date": "2026-11-10",
+          "open": 4.536,
+          "high": 4.644,
+          "low": 4.41,
+          "close": 4.434,
+          "volume": 2883,
+          "rsi": null
+        },
+        {
+          "date": "2026-11-11",
+          "open": 4.44,
+          "high": 4.68,
+          "low": 4.44,
+          "close": 4.488,
+          "volume": 917,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-12",
+          "open": 4.434,
+          "high": 4.68,
+          "low": 4.266,
+          "close": 4.68,
+          "volume": 2467,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-13",
+          "open": 4.44,
+          "high": 4.92,
+          "low": 4.26,
+          "close": 4.86,
+          "volume": 2417,
+          "rsi": null,
+          "swing_low": true
+        },
+        {
+          "date": "2026-11-16",
+          "open": 4.56,
+          "high": 5.082,
+          "low": 4.56,
+          "close": 5.082,
+          "volume": 1167,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-17",
+          "open": 4.74,
+          "high": 4.86,
+          "low": 4.2,
+          "close": 4.62,
+          "volume": 3517,
+          "rsi": null,
+          "swing_low": true
+        },
+        {
+          "date": "2026-11-18",
+          "open": 4.446,
+          "high": 4.62,
+          "low": 4.26,
+          "close": 4.476,
+          "volume": 5967,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-19",
+          "open": 4.29,
+          "high": 4.692,
+          "low": 4.2,
+          "close": 4.2,
+          "volume": 3117,
+          "rsi": null,
+          "swing_low": true
+        },
+        {
+          "date": "2026-11-20",
+          "open": 4.284,
+          "high": 4.5,
+          "low": 4.2,
+          "close": 4.2,
+          "volume": 1217,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-23",
+          "open": 4.182,
+          "high": 4.26,
+          "low": 4.08,
+          "close": 4.11,
+          "volume": 3067,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-24",
+          "open": 3.726,
+          "high": 4.2,
+          "low": 3.708,
+          "close": 4.146,
+          "volume": 6267,
+          "rsi": null,
+          "swing_low": true
+        },
+        {
+          "date": "2026-11-25",
+          "open": 4.194,
+          "high": 4.59,
+          "low": 4.08,
+          "close": 4.218,
+          "volume": 4583,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-27",
+          "open": 3.701,
+          "high": 3.701,
+          "low": 3.64,
+          "close": 3.7,
+          "volume": 4100,
+          "rsi": null,
+          "swing_low": true
+        },
+        {
+          "date": "2026-11-30",
+          "open": 3.75,
+          "high": 4.286,
+          "low": 3.75,
+          "close": 3.95,
+          "volume": 13700,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-01",
+          "open": 4.29,
+          "high": 5.08,
+          "low": 4.12,
+          "close": 5.08,
+          "volume": 20700,
+          "rsi": 58.91,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-02",
+          "open": 4.71,
+          "high": 5.12,
+          "low": 4.55,
+          "close": 4.8,
+          "volume": 4100,
+          "rsi": 54.39,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-03",
+          "open": 4.73,
+          "high": 5.02,
+          "low": 3.79,
+          "close": 4.485,
+          "volume": 7300,
+          "rsi": 49.76,
+          "swing_low": true
+        },
+        {
+          "date": "2026-12-04",
+          "open": 4.48,
+          "high": 4.62,
+          "low": 4.28,
+          "close": 4.35,
+          "volume": 4100,
+          "rsi": 47.88,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-07",
+          "open": 4.4,
+          "high": 5.03,
+          "low": 4.25,
+          "close": 4.6,
+          "volume": 24700,
+          "rsi": 51.53,
+          "swing_low": true
+        },
+        {
+          "date": "2026-12-08",
+          "open": 4.45,
+          "high": 4.9,
+          "low": 4.28,
+          "close": 4.6,
+          "volume": 10500,
+          "rsi": 51.53,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-09",
+          "open": 4.97,
+          "high": 5.019,
+          "low": 1.775,
+          "close": 1.81,
+          "volume": 399400,
+          "rsi": 27.02,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1.72,
+          "high": 1.73,
+          "low": 1.381,
+          "close": 1.43,
+          "volume": 109400,
+          "rsi": 25.26,
+          "swing_low": true
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1.51,
+          "high": 2.15,
+          "low": 1.445,
+          "close": 1.65,
+          "volume": 722200,
+          "rsi": 28.18,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1.61,
+          "high": 6.46,
+          "low": 1.562,
+          "close": 2.37,
+          "volume": 44751600,
+          "rsi": 36.87,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1.73,
+          "high": 4.95,
+          "low": 1.41,
+          "close": 3.9,
+          "volume": 29622100,
+          "rsi": 50.57,
+          "swing_low": true
+        },
+        {
+          "date": "2026-12-16",
+          "open": 4.1,
+          "high": 4.27,
+          "low": 3.5,
+          "close": 4.12,
+          "volume": 938800,
+          "rsi": 52.17,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-17",
+          "open": 4.35,
+          "high": 5.048,
+          "low": 3.7,
+          "close": 4.92,
+          "volume": 534600,
+          "rsi": 57.57,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-18",
+          "open": 4.95,
+          "high": 5.7,
+          "low": 4.51,
+          "close": 4.51,
+          "volume": 294700,
+          "rsi": 54.19,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-21",
+          "open": 4.65,
+          "high": 4.8,
+          "low": 3.235,
+          "close": 3.29,
+          "volume": 235700,
+          "rsi": 45.62,
+          "swing_low": true
+        },
+        {
+          "date": "2026-12-23",
+          "open": 3.76,
+          "high": 3.9499,
+          "low": 3.6901,
+          "close": 3.77,
+          "volume": 51188,
+          "rsi": 49.04
+        }
+      ],
+      "discovered_at": "2026-12-16T20:53:05.405025+00:00"
+    },
+    {
+      "price": 1.8,
       "float": "≤ 1.7M",
       "float_exact": false,
       "float_source": "yahoo_outstanding",
@@ -2518,7 +2519,7 @@
       "readiness_score": 45,
       "days_since_peak": 5,
       "base_support": 1.35,
-      "distance_from_base_pct": 34.07,
+      "distance_from_base_pct": 33.33,
       "has_upcoming_catalyst": false,
       "catalyst_detail": "",
       "has_warning": false,
@@ -2532,13 +2533,13 @@
         "bars": 4
       },
       "indicators": {
-        "rsi": 45.64,
+        "rsi": 45.43,
         "rsi_prev": 48.76,
-        "ema9": 1.8589,
-        "ema20": 1.9085,
-        "vwap": 2.0621,
+        "ema9": 1.8569,
+        "ema20": 1.9076,
+        "vwap": 2.062,
         "rvol": 0.02,
-        "macd_hist": 0.04955
+        "macd_hist": 0.04891
       },
       "checklist": [
         {
@@ -2546,7 +2547,7 @@
           "rule": "قريب من منطقة القاع (أقل من 15%)",
           "points": 20,
           "status": false,
-          "note": "البعد الحالي عن القاع 34.1% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
+          "note": "البعد الحالي عن القاع 33.3% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
         },
         {
           "key": "pattern",
@@ -2611,7 +2612,7 @@
       "prior_rally_pct": 282.96,
       "surge_pct": 282.96,
       "max_drawdown_pct": 72.44,
-      "drawdown_pct": 64.99,
+      "drawdown_pct": 65.18,
       "float_shares": 1719255,
       "support": {
         "level": 1.35,
@@ -2619,34 +2620,34 @@
         "stable_sessions": 3,
         "stable_bars": 4,
         "near_support": false,
-        "distance_pct": 34.07,
+        "distance_pct": 33.33,
         "tests": 1,
         "false_breakdown": false,
         "holding": true
       },
       "technical": {
-        "rsi": 45.64,
+        "rsi": 45.43,
         "rsi_prev": 48.76,
         "rsi_oversold_recent": true,
         "rsi_turning_up": false,
-        "ema9": 1.8589,
-        "ema20": 1.9085,
-        "ema50": 2.3264,
+        "ema9": 1.8569,
+        "ema20": 1.9076,
+        "ema50": 2.3254,
         "ema20_reclaim": false,
         "ema20_rising": true,
         "ema50_reclaim": false,
-        "macd": -0.11367,
-        "macd_signal": -0.16322,
-        "macd_hist": 0.04955,
+        "macd": -0.11447,
+        "macd_signal": -0.16338,
+        "macd_hist": 0.04891,
         "macd_hist_prev": 0.058,
         "macd_cross": false,
         "macd_improving": false,
         "rvol": 0.02,
         "volume_ratio": 0.02,
-        "body_pct": 3.72,
+        "body_pct": 4.26,
         "volume_confirm": false,
         "positive_confirmations": 0,
-        "vwap": 2.0621,
+        "vwap": 2.062,
         "vwap_reclaim": false,
         "volume_ok": true,
         "volume_mode": "dry",
@@ -2694,14 +2695,14 @@
         "prior_high": 5.17
       },
       "plan": {
-        "entry_price": 1.81,
-        "entry": 1.81,
+        "entry_price": 1.8,
+        "entry": 1.8,
         "entry_low": 1.425,
-        "entry_high": 1.81,
+        "entry_high": 1.8,
         "stop_loss": 1.323,
         "stop": 1.323,
         "stop_basis": "أدنى قاع تشكّل بعد القمة −2%",
-        "stop_pct": -26.9,
+        "stop_pct": -26.5,
         "target_1": 2.09,
         "target_2": 5.17,
         "tp1_basis": "آخر Lower High",
@@ -2712,11 +2713,11 @@
         "targets_detail": [
           {
             "price": 2.09,
-            "gain_pct": 15.5
+            "gain_pct": 16.1
           },
           {
             "price": 5.17,
-            "gain_pct": 185.6
+            "gain_pct": 187.2
           }
         ],
         "final_100_target": 5.17,
@@ -2733,53 +2734,53 @@
         "earnings_dates_count": 0
       },
       "ticker": "CGTL",
-      "computed_at": "2026-12-23T18:48:08.099070+00:00",
+      "computed_at": "2026-12-23T21:08:04.438092+00:00",
       "float_status": "bound",
       "technical_4h": {
-        "rsi": 48.68,
-        "rsi_prev": 48.68,
+        "rsi": 49.06,
+        "rsi_prev": 48.61,
         "rsi_oversold_recent": false,
-        "rsi_turning_up": false,
-        "ema9": 1.9104,
-        "ema20": 1.9238,
-        "ema50": 1.8988,
+        "rsi_turning_up": true,
+        "ema9": 1.8943,
+        "ema20": 1.9159,
+        "ema50": 1.9022,
         "ema20_reclaim": false,
         "ema20_rising": false,
         "ema50_reclaim": false,
-        "macd": -0.00366,
-        "macd_signal": 0.01115,
-        "macd_hist": -0.01482,
-        "macd_hist_prev": -0.00783,
+        "macd": -0.01227,
+        "macd_signal": 0.00434,
+        "macd_hist": -0.01661,
+        "macd_hist_prev": -0.01416,
         "macd_cross": false,
         "macd_improving": false,
         "rvol": 0.0,
         "volume_ratio": 0.0,
-        "body_pct": 2.69,
+        "body_pct": 1.1,
         "volume_confirm": false,
-        "positive_confirmations": 0
+        "positive_confirmations": 1
       },
       "technical_1h": {
-        "rsi": 49.71,
-        "rsi_prev": 52.35,
+        "rsi": 54.22,
+        "rsi_prev": 53.15,
         "rsi_oversold_recent": false,
-        "rsi_turning_up": false,
-        "ema9": 1.8932,
-        "ema20": 1.9105,
-        "ema50": 1.8171,
+        "rsi_turning_up": true,
+        "ema9": 1.8565,
+        "ema20": 1.8831,
+        "ema50": 1.7948,
         "ema20_reclaim": false,
         "ema20_rising": false,
-        "ema50_reclaim": false,
-        "macd": 0.01282,
-        "macd_signal": 0.05106,
-        "macd_hist": -0.03824,
-        "macd_hist_prev": -0.03681,
+        "ema50_reclaim": true,
+        "macd": -0.00018,
+        "macd_signal": 0.03366,
+        "macd_hist": -0.03384,
+        "macd_hist_prev": -0.03804,
         "macd_cross": false,
-        "macd_improving": false,
-        "rvol": 0.01,
-        "volume_ratio": 0.01,
-        "body_pct": 0.0,
+        "macd_improving": true,
+        "rvol": 0.03,
+        "volume_ratio": 0.03,
+        "body_pct": 1.1,
         "volume_confirm": false,
-        "positive_confirmations": 0
+        "positive_confirmations": 3
       },
       "chart": [
         {
@@ -3075,25 +3076,600 @@
           "date": "2026-12-23",
           "open": 1.88,
           "high": 1.9,
-          "low": 1.81,
-          "close": 1.81,
-          "volume": 27274,
-          "rsi": 44.6
+          "low": 1.8,
+          "close": 1.8,
+          "volume": 30456,
+          "rsi": 44.39
         }
       ],
       "discovered_at": "2026-12-18T17:30:13.208117+00:00"
     },
     {
-      "price": 3.4456,
+      "price": 2.9,
+      "float": "≤ 2.5M",
+      "float_exact": false,
+      "float_source": "yahoo_outstanding",
+      "shares_outstanding": 2492351,
+      "stage": "قيد المتابعة",
+      "readiness_score": 45,
+      "days_since_peak": 13,
+      "base_support": 2.84,
+      "distance_from_base_pct": 2.11,
+      "has_upcoming_catalyst": false,
+      "catalyst_detail": "",
+      "has_warning": false,
+      "warning_detail": "",
+      "pattern_type": "قاع مزدوج (Double Bottom)",
+      "pattern_detail": {
+        "type": "قاع مزدوج (Double Bottom)",
+        "detail": "قاعان عند 2.57 و2.57 (فارق أقل من 5%)",
+        "level": 2.57,
+        "neckline": 2.65,
+        "bars": 6
+      },
+      "indicators": {
+        "rsi": 44.37,
+        "rsi_prev": 45.85,
+        "ema9": 2.8763,
+        "ema20": 3.0061,
+        "vwap": 2.8805,
+        "rvol": 0.02,
+        "macd_hist": 0.0337
+      },
+      "checklist": [
+        {
+          "key": "near_base",
+          "rule": "قريب من منطقة القاع (أقل من 15%)",
+          "points": 20,
+          "status": true,
+          "note": "البعد الحالي عن القاع 2.1%"
+        },
+        {
+          "key": "pattern",
+          "rule": "قاع مزدوج (Double Bottom)",
+          "points": 15,
+          "status": true
+        },
+        {
+          "key": "stable",
+          "rule": "ثبات الدعم لجلستين متتاليتين أو أكثر",
+          "points": 15,
+          "status": false
+        },
+        {
+          "key": "rsi",
+          "rule": "RSI يتحسن من التشبع البيعي",
+          "points": 10,
+          "status": false
+        },
+        {
+          "key": "volume",
+          "rule": "جفاف البيع وهدوء الفوليوم (RVOL <= 0.8x)",
+          "points": 10,
+          "status": false
+        },
+        {
+          "key": "ema20",
+          "rule": "استعادة EMA20 (الإغلاق فوق المتوسط)",
+          "points": 10,
+          "status": false
+        },
+        {
+          "key": "vwap",
+          "rule": "السعر فوق VWAP",
+          "points": 5,
+          "status": true
+        },
+        {
+          "key": "macd",
+          "rule": "تحسن MACD Histogram",
+          "points": 5,
+          "status": true
+        },
+        {
+          "key": "catalyst",
+          "rule": "محفز مستقبلي قادم",
+          "points": 10,
+          "status": false
+        }
+      ],
+      "missing_conditions": [
+        "الأسعار لم تثبت فوق الدعم لجلستين متتاليتين بعد",
+        "RSI لم يبدأ التحسن من منطقة التشبع البيعي بعد",
+        "الفوليوم لم يجف بعد ولا يوجد زخم خفيف مبكر",
+        "السعر لم يستعد EMA20 بعد",
+        "لا يوجد محفز مستقبلي معروف خلال 7–30 يومًا"
+      ],
+      "event_date": "2026-12-03",
+      "event_price": 4.1,
+      "prior_base": 2.84,
+      "prior_high": 5.95,
+      "prior_rally_pct": 109.51,
+      "surge_pct": 109.51,
+      "max_drawdown_pct": 58.82,
+      "drawdown_pct": 51.26,
+      "float_shares": 2492351,
+      "support": {
+        "level": 2.84,
+        "trough_low": 2.45,
+        "stable_sessions": 4,
+        "stable_bars": 0,
+        "near_support": true,
+        "distance_pct": 2.11,
+        "tests": 12,
+        "false_breakdown": true,
+        "holding": false
+      },
+      "technical": {
+        "rsi": 44.37,
+        "rsi_prev": 45.85,
+        "rsi_oversold_recent": true,
+        "rsi_turning_up": false,
+        "ema9": 2.8763,
+        "ema20": 3.0061,
+        "ema50": 3.7483,
+        "ema20_reclaim": false,
+        "ema20_rising": false,
+        "ema50_reclaim": false,
+        "macd": -0.20168,
+        "macd_signal": -0.23538,
+        "macd_hist": 0.0337,
+        "macd_hist_prev": 0.02641,
+        "macd_cross": false,
+        "macd_improving": true,
+        "rvol": 0.02,
+        "volume_ratio": 0.02,
+        "body_pct": 2.36,
+        "volume_confirm": false,
+        "positive_confirmations": 1,
+        "vwap": 2.8805,
+        "vwap_reclaim": true,
+        "volume_ok": false,
+        "volume_mode": "none",
+        "rsi_recovery_signal": false,
+        "rsi_min_since_peak": 35.35,
+        "rsi_min_intraday": 33.98,
+        "higher_low": false,
+        "no_new_low": true,
+        "stable_bars": 0,
+        "lower_high_level": 3.2
+      },
+      "signal_flags": {
+        "near_base": true,
+        "pattern": true,
+        "stable": false,
+        "rsi": false,
+        "volume": false,
+        "ema20": false,
+        "vwap": true,
+        "macd": true,
+        "catalyst": false
+      },
+      "points": {
+        "near_base": 20,
+        "pattern": 15,
+        "stable": 0,
+        "rsi": 0,
+        "volume": 0,
+        "ema20": 0,
+        "vwap": 5,
+        "macd": 5,
+        "catalyst": 0
+      },
+      "pattern": {
+        "type": "قاع مزدوج (Double Bottom)",
+        "detail": "قاعان عند 2.57 و2.57 (فارق أقل من 5%)",
+        "level": 2.57,
+        "neckline": 2.65,
+        "bars": 6
+      },
+      "chart_levels": {
+        "support": 2.84,
+        "neckline": 2.65,
+        "resistance": 3.2,
+        "prior_high": 5.95
+      },
+      "plan": {
+        "entry_price": 2.9,
+        "entry": 2.9,
+        "entry_low": 2.45,
+        "entry_high": 2.9,
+        "stop_loss": 2.401,
+        "stop": 2.401,
+        "stop_basis": "القاع (Base Support) −2%",
+        "stop_pct": -17.2,
+        "target_1": 3.2,
+        "target_2": 5.95,
+        "tp1_basis": "آخر Lower High",
+        "targets": [
+          3.2,
+          5.95
+        ],
+        "targets_detail": [
+          {
+            "price": 3.2,
+            "gain_pct": 10.3
+          },
+          {
+            "price": 5.95,
+            "gain_pct": 105.2
+          }
+        ],
+        "final_100_target": 5.95,
+        "ready": false
+      },
+      "status": "قيد المتابعة",
+      "ready": false,
+      "semi_ready": false,
+      "news": {
+        "warnings": [],
+        "catalysts": [],
+        "temp_excluded": false,
+        "headlines_count": 0,
+        "earnings_dates_count": 0
+      },
+      "ticker": "GIXI",
+      "computed_at": "2026-12-23T21:08:04.438092+00:00",
+      "float_status": "bound",
+      "technical_4h": {
+        "rsi": 49.43,
+        "rsi_prev": 47.31,
+        "rsi_oversold_recent": false,
+        "rsi_turning_up": true,
+        "ema9": 2.8574,
+        "ema20": 2.8244,
+        "ema50": 2.8252,
+        "ema20_reclaim": true,
+        "ema20_rising": true,
+        "ema50_reclaim": true,
+        "macd": 0.02898,
+        "macd_signal": 0.01954,
+        "macd_hist": 0.00944,
+        "macd_hist_prev": 0.01278,
+        "macd_cross": false,
+        "macd_improving": false,
+        "rvol": 0.01,
+        "volume_ratio": 0.01,
+        "body_pct": 0.35,
+        "volume_confirm": false,
+        "positive_confirmations": 3
+      },
+      "technical_1h": {
+        "rsi": 55.91,
+        "rsi_prev": 52.52,
+        "rsi_oversold_recent": false,
+        "rsi_turning_up": true,
+        "ema9": 2.8654,
+        "ema20": 2.8599,
+        "ema50": 2.7874,
+        "ema20_reclaim": true,
+        "ema20_rising": false,
+        "ema50_reclaim": true,
+        "macd": 0.02445,
+        "macd_signal": 0.04447,
+        "macd_hist": -0.02002,
+        "macd_hist_prev": -0.02212,
+        "macd_cross": false,
+        "macd_improving": true,
+        "rvol": 0.06,
+        "volume_ratio": 0.06,
+        "body_pct": 0.35,
+        "volume_confirm": false,
+        "positive_confirmations": 3
+      },
+      "chart": [
+        {
+          "date": "2026-11-10",
+          "open": 3.53,
+          "high": 3.62,
+          "low": 3.37,
+          "close": 3.39,
+          "volume": 26200,
+          "rsi": null
+        },
+        {
+          "date": "2026-11-11",
+          "open": 3.52,
+          "high": 3.55,
+          "low": 3.45,
+          "close": 3.47,
+          "volume": 8200,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-12",
+          "open": 3.48,
+          "high": 3.5,
+          "low": 3.42,
+          "close": 3.42,
+          "volume": 7500,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-13",
+          "open": 3.36,
+          "high": 3.41,
+          "low": 3.25,
+          "close": 3.25,
+          "volume": 16000,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-16",
+          "open": 3.21,
+          "high": 3.3,
+          "low": 3.13,
+          "close": 3.18,
+          "volume": 9700,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-17",
+          "open": 3.14,
+          "high": 3.33,
+          "low": 3.0,
+          "close": 3.06,
+          "volume": 28300,
+          "rsi": null,
+          "swing_low": true
+        },
+        {
+          "date": "2026-11-18",
+          "open": 3.05,
+          "high": 3.16,
+          "low": 3.01,
+          "close": 3.16,
+          "volume": 17700,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-19",
+          "open": 3.02,
+          "high": 3.26,
+          "low": 3.02,
+          "close": 3.04,
+          "volume": 6200,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-20",
+          "open": 2.97,
+          "high": 3.04,
+          "low": 2.84,
+          "close": 3.04,
+          "volume": 7400,
+          "rsi": null,
+          "swing_low": true
+        },
+        {
+          "date": "2026-11-23",
+          "open": 3.01,
+          "high": 3.11,
+          "low": 2.95,
+          "close": 3.02,
+          "volume": 18400,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-24",
+          "open": 3.15,
+          "high": 3.15,
+          "low": 3.06,
+          "close": 3.06,
+          "volume": 19400,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-25",
+          "open": 2.96,
+          "high": 3.13,
+          "low": 2.96,
+          "close": 3.01,
+          "volume": 4900,
+          "rsi": null,
+          "swing_low": true
+        },
+        {
+          "date": "2026-11-27",
+          "open": 2.98,
+          "high": 3.22,
+          "low": 2.98,
+          "close": 3.13,
+          "volume": 4200,
+          "rsi": null,
+          "swing_low": false
+        },
+        {
+          "date": "2026-11-30",
+          "open": 3.02,
+          "high": 3.19,
+          "low": 2.97,
+          "close": 2.97,
+          "volume": 31300,
+          "rsi": null,
+          "swing_low": true
+        },
+        {
+          "date": "2026-12-01",
+          "open": 3.19,
+          "high": 3.19,
+          "low": 2.98,
+          "close": 3.02,
+          "volume": 10300,
+          "rsi": 33.91,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-02",
+          "open": 3.0,
+          "high": 3.13,
+          "low": 3.0,
+          "close": 3.09,
+          "volume": 6400,
+          "rsi": 37.98,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-03",
+          "open": 5.55,
+          "high": 5.95,
+          "low": 3.46,
+          "close": 4.1,
+          "volume": 15808300,
+          "rsi": 68.29,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-04",
+          "open": 3.17,
+          "high": 4.0,
+          "low": 3.08,
+          "close": 3.55,
+          "volume": 480500,
+          "rsi": 53.08,
+          "swing_low": true
+        },
+        {
+          "date": "2026-12-07",
+          "open": 3.61,
+          "high": 3.79,
+          "low": 3.25,
+          "close": 3.57,
+          "volume": 317900,
+          "rsi": 53.48,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-08",
+          "open": 3.63,
+          "high": 3.63,
+          "low": 3.09,
+          "close": 3.16,
+          "volume": 175800,
+          "rsi": 44.91,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-09",
+          "open": 3.11,
+          "high": 3.24,
+          "low": 2.92,
+          "close": 2.92,
+          "volume": 38200,
+          "rsi": 40.79,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-10",
+          "open": 2.9,
+          "high": 3.01,
+          "low": 2.68,
+          "close": 2.68,
+          "volume": 39700,
+          "rsi": 37.12,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-11",
+          "open": 2.5,
+          "high": 3.2,
+          "low": 2.46,
+          "close": 2.84,
+          "volume": 1922800,
+          "rsi": 40.93,
+          "swing_low": true
+        },
+        {
+          "date": "2026-12-14",
+          "open": 2.8,
+          "high": 2.8,
+          "low": 2.52,
+          "close": 2.52,
+          "volume": 39300,
+          "rsi": 36.2,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-15",
+          "open": 2.59,
+          "high": 2.62,
+          "low": 2.47,
+          "close": 2.52,
+          "volume": 79900,
+          "rsi": 36.2,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-16",
+          "open": 2.62,
+          "high": 2.65,
+          "low": 2.45,
+          "close": 2.59,
+          "volume": 36100,
+          "rsi": 38.02,
+          "swing_low": true
+        },
+        {
+          "date": "2026-12-17",
+          "open": 2.62,
+          "high": 2.77,
+          "low": 2.62,
+          "close": 2.72,
+          "volume": 33800,
+          "rsi": 41.36,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-18",
+          "open": 2.79,
+          "high": 3.05,
+          "low": 2.73,
+          "close": 3.01,
+          "volume": 320500,
+          "rsi": 48.08,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-21",
+          "open": 3.0,
+          "high": 3.0,
+          "low": 2.87,
+          "close": 2.98,
+          "volume": 20200,
+          "rsi": 47.48,
+          "swing_low": false
+        },
+        {
+          "date": "2026-12-23",
+          "open": 2.97,
+          "high": 2.97,
+          "low": 2.8,
+          "close": 2.9,
+          "volume": 18941,
+          "rsi": 45.82
+        }
+      ],
+      "discovered_at": "2026-12-04T20:29:30.541462+00:00"
+    },
+    {
+      "price": 2.81,
       "float": "≤ 1.2M",
       "float_exact": false,
       "float_source": "yahoo_outstanding",
       "shares_outstanding": 1180539,
       "stage": "قيد المتابعة",
-      "readiness_score": 45,
+      "readiness_score": 40,
       "days_since_peak": 12,
       "base_support": 1.16,
-      "distance_from_base_pct": 197.03,
+      "distance_from_base_pct": 142.24,
       "has_upcoming_catalyst": false,
       "catalyst_detail": "",
       "has_warning": false,
@@ -3107,13 +3683,13 @@
         "bars": 5
       },
       "indicators": {
-        "rsi": 65.42,
-        "rsi_prev": 39.53,
-        "ema9": 2.1191,
-        "ema20": 2.0416,
-        "vwap": 3.0292,
-        "rvol": 28.5,
-        "macd_hist": 0.05699
+        "rsi": 60.17,
+        "rsi_prev": 39.54,
+        "ema9": 1.9919,
+        "ema20": 1.9811,
+        "vwap": 2.8176,
+        "rvol": 31.7,
+        "macd_hist": 0.01639
       },
       "checklist": [
         {
@@ -3121,7 +3697,7 @@
           "rule": "قريب من منطقة القاع (أقل من 15%)",
           "points": 20,
           "status": false,
-          "note": "البعد الحالي عن القاع 197.0% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
+          "note": "البعد الحالي عن القاع 142.2% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
         },
         {
           "key": "pattern",
@@ -3157,7 +3733,7 @@
           "key": "vwap",
           "rule": "السعر فوق VWAP",
           "points": 5,
-          "status": true
+          "status": false
         },
         {
           "key": "macd",
@@ -3176,6 +3752,7 @@
         "السعر بعيد عن منطقة القاع (أكثر من 15%)",
         "الأسعار لم تثبت فوق الدعم لجلستين متتاليتين بعد",
         "الفوليوم لم يجف بعد ولا يوجد زخم خفيف مبكر",
+        "السعر لم يستعد VWAP المرتكز من قاع الثبات بعد",
         "لا يوجد محفز مستقبلي معروف خلال 7–30 يومًا"
       ],
       "event_date": "2026-12-04",
@@ -3185,7 +3762,7 @@
       "prior_rally_pct": 285.34,
       "surge_pct": 285.34,
       "max_drawdown_pct": 70.92,
-      "drawdown_pct": 22.92,
+      "drawdown_pct": 37.14,
       "float_shares": 1180539,
       "support": {
         "level": 1.16,
@@ -3193,39 +3770,39 @@
         "stable_sessions": 1,
         "stable_bars": 2,
         "near_support": false,
-        "distance_pct": 197.03,
+        "distance_pct": 142.24,
         "tests": 0,
         "false_breakdown": false,
         "holding": true
       },
       "technical": {
-        "rsi": 65.42,
-        "rsi_prev": 39.53,
+        "rsi": 60.17,
+        "rsi_prev": 39.54,
         "rsi_oversold_recent": true,
         "rsi_turning_up": true,
-        "ema9": 2.1191,
-        "ema20": 2.0416,
-        "ema50": 2.5406,
+        "ema9": 1.9919,
+        "ema20": 1.9811,
+        "ema50": 2.5063,
         "ema20_reclaim": true,
-        "ema20_rising": true,
+        "ema20_rising": false,
         "ema50_reclaim": true,
-        "macd": 0.03058,
-        "macd_signal": -0.02642,
-        "macd_hist": 0.05699,
-        "macd_hist_prev": -0.06469,
+        "macd": -0.02004,
+        "macd_signal": -0.03643,
+        "macd_hist": 0.01639,
+        "macd_hist_prev": -0.06473,
         "macd_cross": true,
         "macd_improving": true,
-        "rvol": 28.5,
-        "volume_ratio": 28.5,
-        "body_pct": 123.74,
+        "rvol": 31.7,
+        "volume_ratio": 31.7,
+        "body_pct": 82.47,
         "volume_confirm": true,
-        "positive_confirmations": 5,
-        "vwap": 3.0292,
-        "vwap_reclaim": true,
+        "positive_confirmations": 4,
+        "vwap": 2.8176,
+        "vwap_reclaim": false,
         "volume_ok": false,
         "volume_mode": "none",
         "rsi_recovery_signal": true,
-        "rsi_min_since_peak": 39.53,
+        "rsi_min_since_peak": 39.54,
         "rsi_min_intraday": 22.24,
         "higher_low": false,
         "no_new_low": false,
@@ -3239,7 +3816,7 @@
         "rsi": true,
         "volume": false,
         "ema20": true,
-        "vwap": true,
+        "vwap": false,
         "macd": true,
         "catalyst": false
       },
@@ -3250,7 +3827,7 @@
         "rsi": 10,
         "volume": 0,
         "ema20": 10,
-        "vwap": 5,
+        "vwap": 0,
         "macd": 5,
         "catalyst": 0
       },
@@ -3268,14 +3845,14 @@
         "prior_high": 4.47
       },
       "plan": {
-        "entry_price": 3.4456,
-        "entry": 3.4456,
+        "entry_price": 2.81,
+        "entry": 2.81,
         "entry_low": 1.3,
-        "entry_high": 3.4456,
+        "entry_high": 2.81,
         "stop_loss": 1.1368,
         "stop": 1.1368,
         "stop_basis": "أدنى قاع تشكّل بعد القمة −2%",
-        "stop_pct": -67.0,
+        "stop_pct": -59.5,
         "target_1": 4.47,
         "target_2": 4.6935,
         "tp1_basis": "فيبوناتشي 38.2%",
@@ -3286,11 +3863,11 @@
         "targets_detail": [
           {
             "price": 4.47,
-            "gain_pct": 29.7
+            "gain_pct": 59.1
           },
           {
             "price": 4.6935,
-            "gain_pct": 36.2
+            "gain_pct": 67.0
           }
         ],
         "final_100_target": 4.47,
@@ -3307,51 +3884,51 @@
         "earnings_dates_count": 0
       },
       "ticker": "EHGO",
-      "computed_at": "2026-12-23T18:48:08.099070+00:00",
+      "computed_at": "2026-12-23T21:08:04.438092+00:00",
       "float_status": "bound",
       "technical_4h": {
-        "rsi": 76.2,
-        "rsi_prev": 69.78,
-        "rsi_oversold_recent": true,
-        "rsi_turning_up": true,
-        "ema9": 2.0217,
-        "ema20": 1.9037,
-        "ema50": 2.1137,
-        "ema20_reclaim": true,
-        "ema20_rising": true,
-        "ema50_reclaim": true,
-        "macd": -0.00052,
-        "macd_signal": -0.18525,
-        "macd_hist": 0.18473,
-        "macd_hist_prev": 0.09724,
-        "macd_cross": false,
-        "macd_improving": true,
-        "rvol": 26.99,
-        "volume_ratio": 26.99,
-        "body_pct": 19.48,
-        "volume_confirm": true,
-        "positive_confirmations": 5
-      },
-      "technical_1h": {
-        "rsi": 76.97,
-        "rsi_prev": 86.41,
+        "rsi": 66.63,
+        "rsi_prev": 77.67,
         "rsi_oversold_recent": true,
         "rsi_turning_up": false,
-        "ema9": 2.5912,
-        "ema20": 2.0912,
-        "ema50": 1.7696,
+        "ema9": 2.1698,
+        "ema20": 1.9715,
+        "ema50": 2.0575,
         "ema20_reclaim": true,
         "ema20_rising": true,
         "ema50_reclaim": true,
-        "macd": 0.41908,
-        "macd_signal": 0.17717,
-        "macd_hist": 0.24191,
-        "macd_hist_prev": 0.24846,
+        "macd": 0.0906,
+        "macd_signal": -0.10239,
+        "macd_hist": 0.193,
+        "macd_hist_prev": 0.17136,
+        "macd_cross": false,
+        "macd_improving": true,
+        "rvol": 0.5,
+        "volume_ratio": 0.5,
+        "body_pct": 10.76,
+        "volume_confirm": false,
+        "positive_confirmations": 3
+      },
+      "technical_1h": {
+        "rsi": 63.74,
+        "rsi_prev": 73.72,
+        "rsi_oversold_recent": true,
+        "rsi_turning_up": false,
+        "ema9": 2.7631,
+        "ema20": 2.2754,
+        "ema50": 1.882,
+        "ema20_reclaim": true,
+        "ema20_rising": true,
+        "ema50_reclaim": true,
+        "macd": 0.45095,
+        "macd_signal": 0.27757,
+        "macd_hist": 0.17338,
+        "macd_hist_prev": 0.22914,
         "macd_cross": false,
         "macd_improving": false,
-        "rvol": 0.48,
-        "volume_ratio": 0.48,
-        "body_pct": 7.14,
+        "rvol": 0.5,
+        "volume_ratio": 0.5,
+        "body_pct": 10.76,
         "volume_confirm": false,
         "positive_confirmations": 2
       },
@@ -3650,591 +4227,15 @@
           "open": 1.54,
           "high": 4.12,
           "low": 1.5258,
-          "close": 3.4456,
-          "volume": 55656528,
-          "rsi": 67.09
+          "close": 2.81,
+          "volume": 61896829,
+          "rsi": 61.85
         }
       ],
       "discovered_at": "2026-12-22T04:36:28.991144+00:00"
     },
     {
-      "price": 2.825,
-      "float": "≤ 2.5M",
-      "float_exact": false,
-      "float_source": "yahoo_outstanding",
-      "shares_outstanding": 2492351,
-      "stage": "قيد المتابعة",
-      "readiness_score": 40,
-      "days_since_peak": 13,
-      "base_support": 2.84,
-      "distance_from_base_pct": -0.53,
-      "has_upcoming_catalyst": false,
-      "catalyst_detail": "",
-      "has_warning": false,
-      "warning_detail": "",
-      "pattern_type": "قاع مزدوج (Double Bottom)",
-      "pattern_detail": {
-        "type": "قاع مزدوج (Double Bottom)",
-        "detail": "قاعان عند 2.57 و2.57 (فارق أقل من 5%)",
-        "level": 2.57,
-        "neckline": 2.65,
-        "bars": 6
-      },
-      "indicators": {
-        "rsi": 43.07,
-        "rsi_prev": 45.85,
-        "ema9": 2.8613,
-        "ema20": 2.999,
-        "vwap": 2.8794,
-        "rvol": 0.02,
-        "macd_hist": 0.02891
-      },
-      "checklist": [
-        {
-          "key": "near_base",
-          "rule": "قريب من منطقة القاع (أقل من 15%)",
-          "points": 20,
-          "status": true,
-          "note": "البعد الحالي عن القاع -0.5%"
-        },
-        {
-          "key": "pattern",
-          "rule": "قاع مزدوج (Double Bottom)",
-          "points": 15,
-          "status": true
-        },
-        {
-          "key": "stable",
-          "rule": "ثبات الدعم لجلستين متتاليتين أو أكثر",
-          "points": 15,
-          "status": false
-        },
-        {
-          "key": "rsi",
-          "rule": "RSI يتحسن من التشبع البيعي",
-          "points": 10,
-          "status": false
-        },
-        {
-          "key": "volume",
-          "rule": "جفاف البيع وهدوء الفوليوم (RVOL <= 0.8x)",
-          "points": 10,
-          "status": false
-        },
-        {
-          "key": "ema20",
-          "rule": "استعادة EMA20 (الإغلاق فوق المتوسط)",
-          "points": 10,
-          "status": false
-        },
-        {
-          "key": "vwap",
-          "rule": "السعر فوق VWAP",
-          "points": 5,
-          "status": false
-        },
-        {
-          "key": "macd",
-          "rule": "تحسن MACD Histogram",
-          "points": 5,
-          "status": true
-        },
-        {
-          "key": "catalyst",
-          "rule": "محفز مستقبلي قادم",
-          "points": 10,
-          "status": false
-        }
-      ],
-      "missing_conditions": [
-        "الأسعار لم تثبت فوق الدعم لجلستين متتاليتين بعد",
-        "RSI لم يبدأ التحسن من منطقة التشبع البيعي بعد",
-        "الفوليوم لم يجف بعد ولا يوجد زخم خفيف مبكر",
-        "السعر لم يستعد EMA20 بعد",
-        "السعر لم يستعد VWAP المرتكز من قاع الثبات بعد",
-        "لا يوجد محفز مستقبلي معروف خلال 7–30 يومًا"
-      ],
-      "event_date": "2026-12-03",
-      "event_price": 4.1,
-      "prior_base": 2.84,
-      "prior_high": 5.95,
-      "prior_rally_pct": 109.51,
-      "surge_pct": 109.51,
-      "max_drawdown_pct": 58.82,
-      "drawdown_pct": 52.52,
-      "float_shares": 2492351,
-      "support": {
-        "level": 2.84,
-        "trough_low": 2.45,
-        "stable_sessions": 4,
-        "stable_bars": 0,
-        "near_support": true,
-        "distance_pct": -0.53,
-        "tests": 12,
-        "false_breakdown": true,
-        "holding": false
-      },
-      "technical": {
-        "rsi": 43.07,
-        "rsi_prev": 45.85,
-        "rsi_oversold_recent": true,
-        "rsi_turning_up": false,
-        "ema9": 2.8613,
-        "ema20": 2.999,
-        "ema50": 3.7454,
-        "ema20_reclaim": false,
-        "ema20_rising": false,
-        "ema50_reclaim": false,
-        "macd": -0.20766,
-        "macd_signal": -0.23658,
-        "macd_hist": 0.02891,
-        "macd_hist_prev": 0.02641,
-        "macd_cross": false,
-        "macd_improving": true,
-        "rvol": 0.02,
-        "volume_ratio": 0.02,
-        "body_pct": 4.88,
-        "volume_confirm": false,
-        "positive_confirmations": 1,
-        "vwap": 2.8794,
-        "vwap_reclaim": false,
-        "volume_ok": false,
-        "volume_mode": "none",
-        "rsi_recovery_signal": false,
-        "rsi_min_since_peak": 35.35,
-        "rsi_min_intraday": 33.98,
-        "higher_low": false,
-        "no_new_low": true,
-        "stable_bars": 0,
-        "lower_high_level": 3.2
-      },
-      "signal_flags": {
-        "near_base": true,
-        "pattern": true,
-        "stable": false,
-        "rsi": false,
-        "volume": false,
-        "ema20": false,
-        "vwap": false,
-        "macd": true,
-        "catalyst": false
-      },
-      "points": {
-        "near_base": 20,
-        "pattern": 15,
-        "stable": 0,
-        "rsi": 0,
-        "volume": 0,
-        "ema20": 0,
-        "vwap": 0,
-        "macd": 5,
-        "catalyst": 0
-      },
-      "pattern": {
-        "type": "قاع مزدوج (Double Bottom)",
-        "detail": "قاعان عند 2.57 و2.57 (فارق أقل من 5%)",
-        "level": 2.57,
-        "neckline": 2.65,
-        "bars": 6
-      },
-      "chart_levels": {
-        "support": 2.84,
-        "neckline": 2.65,
-        "resistance": 3.2,
-        "prior_high": 5.95
-      },
-      "plan": {
-        "entry_price": 2.825,
-        "entry": 2.825,
-        "entry_low": 2.45,
-        "entry_high": 2.825,
-        "stop_loss": 2.401,
-        "stop": 2.401,
-        "stop_basis": "القاع (Base Support) −2%",
-        "stop_pct": -15.0,
-        "target_1": 3.2,
-        "target_2": 5.95,
-        "tp1_basis": "آخر Lower High",
-        "targets": [
-          3.2,
-          5.95
-        ],
-        "targets_detail": [
-          {
-            "price": 3.2,
-            "gain_pct": 13.3
-          },
-          {
-            "price": 5.95,
-            "gain_pct": 110.6
-          }
-        ],
-        "final_100_target": 5.95,
-        "ready": false
-      },
-      "status": "قيد المتابعة",
-      "ready": false,
-      "semi_ready": false,
-      "news": {
-        "warnings": [],
-        "catalysts": [],
-        "temp_excluded": false,
-        "headlines_count": 0,
-        "earnings_dates_count": 0
-      },
-      "ticker": "GIXI",
-      "computed_at": "2026-12-23T18:48:08.099070+00:00",
-      "float_status": "bound",
-      "technical_4h": {
-        "rsi": 44.8,
-        "rsi_prev": 46.03,
-        "rsi_oversold_recent": true,
-        "rsi_turning_up": false,
-        "ema9": 2.857,
-        "ema20": 2.8306,
-        "ema50": 2.8804,
-        "ema20_reclaim": false,
-        "ema20_rising": true,
-        "ema50_reclaim": false,
-        "macd": 0.01198,
-        "macd_signal": -0.00675,
-        "macd_hist": 0.01873,
-        "macd_hist_prev": 0.0265,
-        "macd_cross": false,
-        "macd_improving": false,
-        "rvol": 0.16,
-        "volume_ratio": 0.16,
-        "body_pct": 0.89,
-        "volume_confirm": false,
-        "positive_confirmations": 0
-      },
-      "technical_1h": {
-        "rsi": 53.04,
-        "rsi_prev": 55.51,
-        "rsi_oversold_recent": false,
-        "rsi_turning_up": false,
-        "ema9": 2.8667,
-        "ema20": 2.8577,
-        "ema50": 2.7719,
-        "ema20_reclaim": false,
-        "ema20_rising": false,
-        "ema50_reclaim": true,
-        "macd": 0.03133,
-        "macd_signal": 0.05477,
-        "macd_hist": -0.02344,
-        "macd_hist_prev": -0.02214,
-        "macd_cross": false,
-        "macd_improving": false,
-        "rvol": 0.15,
-        "volume_ratio": 0.15,
-        "body_pct": 0.88,
-        "volume_confirm": false,
-        "positive_confirmations": 1
-      },
-      "chart": [
-        {
-          "date": "2026-11-10",
-          "open": 3.53,
-          "high": 3.62,
-          "low": 3.37,
-          "close": 3.39,
-          "volume": 26200,
-          "rsi": null
-        },
-        {
-          "date": "2026-11-11",
-          "open": 3.52,
-          "high": 3.55,
-          "low": 3.45,
-          "close": 3.47,
-          "volume": 8200,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-12",
-          "open": 3.48,
-          "high": 3.5,
-          "low": 3.42,
-          "close": 3.42,
-          "volume": 7500,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-13",
-          "open": 3.36,
-          "high": 3.41,
-          "low": 3.25,
-          "close": 3.25,
-          "volume": 16000,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-16",
-          "open": 3.21,
-          "high": 3.3,
-          "low": 3.13,
-          "close": 3.18,
-          "volume": 9700,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-17",
-          "open": 3.14,
-          "high": 3.33,
-          "low": 3.0,
-          "close": 3.06,
-          "volume": 28300,
-          "rsi": null,
-          "swing_low": true
-        },
-        {
-          "date": "2026-11-18",
-          "open": 3.05,
-          "high": 3.16,
-          "low": 3.01,
-          "close": 3.16,
-          "volume": 17700,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-19",
-          "open": 3.02,
-          "high": 3.26,
-          "low": 3.02,
-          "close": 3.04,
-          "volume": 6200,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-20",
-          "open": 2.97,
-          "high": 3.04,
-          "low": 2.84,
-          "close": 3.04,
-          "volume": 7400,
-          "rsi": null,
-          "swing_low": true
-        },
-        {
-          "date": "2026-11-23",
-          "open": 3.01,
-          "high": 3.11,
-          "low": 2.95,
-          "close": 3.02,
-          "volume": 18400,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-24",
-          "open": 3.15,
-          "high": 3.15,
-          "low": 3.06,
-          "close": 3.06,
-          "volume": 19400,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-25",
-          "open": 2.96,
-          "high": 3.13,
-          "low": 2.96,
-          "close": 3.01,
-          "volume": 4900,
-          "rsi": null,
-          "swing_low": true
-        },
-        {
-          "date": "2026-11-27",
-          "open": 2.98,
-          "high": 3.22,
-          "low": 2.98,
-          "close": 3.13,
-          "volume": 4200,
-          "rsi": null,
-          "swing_low": false
-        },
-        {
-          "date": "2026-11-30",
-          "open": 3.02,
-          "high": 3.19,
-          "low": 2.97,
-          "close": 2.97,
-          "volume": 31300,
-          "rsi": null,
-          "swing_low": true
-        },
-        {
-          "date": "2026-12-01",
-          "open": 3.19,
-          "high": 3.19,
-          "low": 2.98,
-          "close": 3.02,
-          "volume": 10300,
-          "rsi": 33.91,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-02",
-          "open": 3.0,
-          "high": 3.13,
-          "low": 3.0,
-          "close": 3.09,
-          "volume": 6400,
-          "rsi": 37.98,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-03",
-          "open": 5.55,
-          "high": 5.95,
-          "low": 3.46,
-          "close": 4.1,
-          "volume": 15808300,
-          "rsi": 68.29,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-04",
-          "open": 3.17,
-          "high": 4.0,
-          "low": 3.08,
-          "close": 3.55,
-          "volume": 480500,
-          "rsi": 53.08,
-          "swing_low": true
-        },
-        {
-          "date": "2026-12-07",
-          "open": 3.61,
-          "high": 3.79,
-          "low": 3.25,
-          "close": 3.57,
-          "volume": 317900,
-          "rsi": 53.48,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-08",
-          "open": 3.63,
-          "high": 3.63,
-          "low": 3.09,
-          "close": 3.16,
-          "volume": 175800,
-          "rsi": 44.91,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-09",
-          "open": 3.11,
-          "high": 3.24,
-          "low": 2.92,
-          "close": 2.92,
-          "volume": 38200,
-          "rsi": 40.79,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-10",
-          "open": 2.9,
-          "high": 3.01,
-          "low": 2.68,
-          "close": 2.68,
-          "volume": 39700,
-          "rsi": 37.12,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-11",
-          "open": 2.5,
-          "high": 3.2,
-          "low": 2.46,
-          "close": 2.84,
-          "volume": 1922800,
-          "rsi": 40.93,
-          "swing_low": true
-        },
-        {
-          "date": "2026-12-14",
-          "open": 2.8,
-          "high": 2.8,
-          "low": 2.52,
-          "close": 2.52,
-          "volume": 39300,
-          "rsi": 36.2,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-15",
-          "open": 2.59,
-          "high": 2.62,
-          "low": 2.47,
-          "close": 2.52,
-          "volume": 79900,
-          "rsi": 36.2,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-16",
-          "open": 2.62,
-          "high": 2.65,
-          "low": 2.45,
-          "close": 2.59,
-          "volume": 36100,
-          "rsi": 38.02,
-          "swing_low": true
-        },
-        {
-          "date": "2026-12-17",
-          "open": 2.62,
-          "high": 2.77,
-          "low": 2.62,
-          "close": 2.72,
-          "volume": 33800,
-          "rsi": 41.36,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-18",
-          "open": 2.79,
-          "high": 3.05,
-          "low": 2.73,
-          "close": 3.01,
-          "volume": 320500,
-          "rsi": 48.08,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-21",
-          "open": 3.0,
-          "high": 3.0,
-          "low": 2.87,
-          "close": 2.98,
-          "volume": 20200,
-          "rsi": 47.48,
-          "swing_low": false
-        },
-        {
-          "date": "2026-12-23",
-          "open": 2.97,
-          "high": 2.97,
-          "low": 2.8,
-          "close": 2.825,
-          "volume": 18220,
-          "rsi": 44.36
-        }
-      ],
-      "discovered_at": "2026-12-04T20:29:30.541462+00:00"
-    },
-    {
-      "price": 3.685,
+      "price": 3.77,
       "float": "غير مؤكد · أسهم مُصدَرة 14.0M",
       "float_exact": false,
       "float_source": "yahoo_outstanding",
@@ -4243,7 +4244,7 @@
       "readiness_score": 35,
       "days_since_peak": 6,
       "base_support": 3.86,
-      "distance_from_base_pct": -4.53,
+      "distance_from_base_pct": -2.33,
       "has_upcoming_catalyst": false,
       "catalyst_detail": "",
       "has_warning": false,
@@ -4257,13 +4258,13 @@
         "bars": 9
       },
       "indicators": {
-        "rsi": 38.94,
+        "rsi": 39.66,
         "rsi_prev": 43.98,
-        "ema9": 4.213,
-        "ema20": 4.5273,
-        "vwap": 3.9619,
-        "rvol": 0.02,
-        "macd_hist": -0.09863
+        "ema9": 4.23,
+        "ema20": 4.5354,
+        "vwap": 3.9587,
+        "rvol": 0.07,
+        "macd_hist": -0.09319
       },
       "checklist": [
         {
@@ -4271,7 +4272,7 @@
           "rule": "قريب من منطقة القاع (أقل من 15%)",
           "points": 20,
           "status": true,
-          "note": "البعد الحالي عن القاع -4.5%"
+          "note": "البعد الحالي عن القاع -2.3%"
         },
         {
           "key": "pattern",
@@ -4338,7 +4339,7 @@
       "prior_rally_pct": 123.06,
       "surge_pct": 123.06,
       "max_drawdown_pct": 62.6,
-      "drawdown_pct": 57.2,
+      "drawdown_pct": 56.21,
       "float_shares": 14011824,
       "support": {
         "level": 3.86,
@@ -4346,34 +4347,34 @@
         "stable_sessions": 4,
         "stable_bars": 0,
         "near_support": true,
-        "distance_pct": -4.53,
+        "distance_pct": -2.33,
         "tests": 6,
         "false_breakdown": true,
         "holding": false
       },
       "technical": {
-        "rsi": 38.94,
+        "rsi": 39.66,
         "rsi_prev": 43.98,
         "rsi_oversold_recent": true,
         "rsi_turning_up": false,
-        "ema9": 4.213,
-        "ema20": 4.5273,
-        "ema50": 4.899,
+        "ema9": 4.23,
+        "ema20": 4.5354,
+        "ema50": 4.9054,
         "ema20_reclaim": false,
         "ema20_rising": false,
         "ema50_reclaim": false,
-        "macd": -0.3059,
-        "macd_signal": -0.20727,
-        "macd_hist": -0.09863,
-        "macd_hist_prev": -0.08276,
+        "macd": -0.29915,
+        "macd_signal": -0.20595,
+        "macd_hist": -0.09319,
+        "macd_hist_prev": -0.08274,
         "macd_cross": false,
         "macd_improving": false,
-        "rvol": 0.02,
-        "volume_ratio": 0.02,
-        "body_pct": 4.29,
+        "rvol": 0.07,
+        "volume_ratio": 0.07,
+        "body_pct": 2.08,
         "volume_confirm": false,
         "positive_confirmations": 0,
-        "vwap": 3.9619,
+        "vwap": 3.9587,
         "vwap_reclaim": false,
         "volume_ok": false,
         "volume_mode": "none",
@@ -4421,14 +4422,14 @@
         "prior_high": 8.61
       },
       "plan": {
-        "entry_price": 3.685,
-        "entry": 3.685,
+        "entry_price": 3.77,
+        "entry": 3.77,
         "entry_low": 3.22,
-        "entry_high": 3.685,
+        "entry_high": 3.77,
         "stop_loss": 3.1556,
         "stop": 3.1556,
         "stop_basis": "القاع (Base Support) −2%",
-        "stop_pct": -14.4,
+        "stop_pct": -16.3,
         "target_1": 3.99,
         "target_2": 8.61,
         "tp1_basis": "آخر Lower High",
@@ -4439,11 +4440,11 @@
         "targets_detail": [
           {
             "price": 3.99,
-            "gain_pct": 8.3
+            "gain_pct": 5.8
           },
           {
             "price": 8.61,
-            "gain_pct": 133.6
+            "gain_pct": 128.4
           }
         ],
         "final_100_target": 8.61,
@@ -4460,31 +4461,31 @@
         "earnings_dates_count": 0
       },
       "ticker": "AASE",
-      "computed_at": "2026-12-23T18:48:08.099070+00:00",
+      "computed_at": "2026-12-23T21:08:04.438092+00:00",
       "float_status": "unverified",
       "float_unverified": true,
       "technical_1h": {
-        "rsi": 44.59,
-        "rsi_prev": 47.87,
+        "rsi": 49.36,
+        "rsi_prev": 44.26,
         "rsi_oversold_recent": false,
-        "rsi_turning_up": false,
-        "ema9": 3.9807,
-        "ema20": 4.0231,
-        "ema50": 3.8743,
+        "rsi_turning_up": true,
+        "ema9": 3.9157,
+        "ema20": 3.9908,
+        "ema50": 3.9251,
         "ema20_reclaim": false,
         "ema20_rising": false,
         "ema50_reclaim": false,
-        "macd": 0.0187,
-        "macd_signal": 0.10372,
-        "macd_hist": -0.08502,
-        "macd_hist_prev": -0.07113,
+        "macd": -0.03185,
+        "macd_signal": 0.03838,
+        "macd_hist": -0.07023,
+        "macd_hist_prev": -0.08428,
         "macd_cross": false,
-        "macd_improving": false,
+        "macd_improving": true,
         "rvol": 0.27,
         "volume_ratio": 0.27,
-        "body_pct": 1.52,
+        "body_pct": 0.0,
         "volume_confirm": false,
-        "positive_confirmations": 0
+        "positive_confirmations": 2
       },
       "chart": [
         {
@@ -4779,17 +4780,17 @@
         {
           "date": "2026-12-23",
           "open": 3.85,
-          "high": 3.85,
+          "high": 3.9824,
           "low": 3.63,
-          "close": 3.685,
-          "volume": 1747,
-          "rsi": 37.82
+          "close": 3.77,
+          "volume": 5370,
+          "rsi": 38.52
         }
       ],
       "discovered_at": "2026-12-16T20:53:05.405025+00:00"
     },
     {
-      "price": 1.1199,
+      "price": 1.17,
       "float": "≤ 3.5M",
       "float_exact": false,
       "float_source": "yahoo_outstanding",
@@ -4798,7 +4799,7 @@
       "readiness_score": 35,
       "days_since_peak": 18,
       "base_support": 0.58,
-      "distance_from_base_pct": 93.09,
+      "distance_from_base_pct": 101.72,
       "has_upcoming_catalyst": false,
       "catalyst_detail": "",
       "has_warning": false,
@@ -4806,19 +4807,19 @@
       "pattern_type": "قاع مزدوج (Double Bottom)",
       "pattern_detail": {
         "type": "قاع مزدوج (Double Bottom)",
-        "detail": "قاعان عند 0.60 و0.61 (فارق أقل من 5%)",
-        "level": 0.6147,
-        "neckline": 0.6743,
-        "bars": 4
+        "detail": "قاعان عند 0.54 و0.54 (فارق أقل من 5%)",
+        "level": 0.541,
+        "neckline": 0.5851,
+        "bars": 3
       },
       "indicators": {
-        "rsi": 58.86,
-        "rsi_prev": 64.62,
-        "ema9": 0.9003,
-        "ema20": 0.8656,
-        "vwap": 1.0674,
-        "rvol": 0.01,
-        "macd_hist": 0.05535
+        "rsi": 60.95,
+        "rsi_prev": 64.63,
+        "ema9": 0.9104,
+        "ema20": 0.8704,
+        "vwap": 1.0675,
+        "rvol": 0.02,
+        "macd_hist": 0.05854
       },
       "checklist": [
         {
@@ -4826,7 +4827,7 @@
           "rule": "قريب من منطقة القاع (أقل من 15%)",
           "points": 20,
           "status": false,
-          "note": "البعد الحالي عن القاع 93.1% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
+          "note": "البعد الحالي عن القاع 101.7% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
         },
         {
           "key": "pattern",
@@ -4891,7 +4892,7 @@
       "prior_rally_pct": 181.03,
       "surge_pct": 181.03,
       "max_drawdown_pct": 69.33,
-      "drawdown_pct": 31.29,
+      "drawdown_pct": 28.22,
       "float_shares": 3493442,
       "support": {
         "level": 0.58,
@@ -4899,34 +4900,34 @@
         "stable_sessions": 4,
         "stable_bars": 0,
         "near_support": false,
-        "distance_pct": 93.09,
+        "distance_pct": 101.72,
         "tests": 8,
         "false_breakdown": true,
         "holding": false
       },
       "technical": {
-        "rsi": 58.86,
-        "rsi_prev": 64.62,
+        "rsi": 60.95,
+        "rsi_prev": 64.63,
         "rsi_oversold_recent": true,
         "rsi_turning_up": false,
-        "ema9": 0.9003,
-        "ema20": 0.8656,
-        "ema50": 0.9696,
+        "ema9": 0.9104,
+        "ema20": 0.8704,
+        "ema50": 0.9695,
         "ema20_reclaim": true,
         "ema20_rising": true,
         "ema50_reclaim": true,
-        "macd": -0.00181,
-        "macd_signal": -0.05716,
-        "macd_hist": 0.05535,
-        "macd_hist_prev": 0.04417,
+        "macd": 0.00221,
+        "macd_signal": -0.05634,
+        "macd_hist": 0.05854,
+        "macd_hist_prev": 0.04416,
         "macd_cross": false,
         "macd_improving": true,
-        "rvol": 0.01,
-        "volume_ratio": 0.01,
-        "body_pct": 2.19,
+        "rvol": 0.02,
+        "volume_ratio": 0.02,
+        "body_pct": 2.18,
         "volume_confirm": false,
         "positive_confirmations": 3,
-        "vwap": 1.0674,
+        "vwap": 1.0675,
         "vwap_reclaim": true,
         "volume_ok": false,
         "volume_mode": "none",
@@ -4962,26 +4963,26 @@
       },
       "pattern": {
         "type": "قاع مزدوج (Double Bottom)",
-        "detail": "قاعان عند 0.60 و0.61 (فارق أقل من 5%)",
-        "level": 0.6147,
-        "neckline": 0.6743,
-        "bars": 4
+        "detail": "قاعان عند 0.54 و0.54 (فارق أقل من 5%)",
+        "level": 0.541,
+        "neckline": 0.5851,
+        "bars": 3
       },
       "chart_levels": {
         "support": 0.58,
-        "neckline": 0.6743,
+        "neckline": 0.5851,
         "resistance": 0.583,
         "prior_high": 1.63
       },
       "plan": {
-        "entry_price": 1.1199,
-        "entry": 1.1199,
+        "entry_price": 1.17,
+        "entry": 1.17,
         "entry_low": 0.5,
-        "entry_high": 1.1199,
+        "entry_high": 1.17,
         "stop_loss": 0.49,
         "stop": 0.49,
         "stop_basis": "القاع (Base Support) −2%",
-        "stop_pct": -56.2,
+        "stop_pct": -58.1,
         "target_1": 1.63,
         "target_2": 1.7115,
         "tp1_basis": "فيبوناتشي 38.2%",
@@ -4992,11 +4993,11 @@
         "targets_detail": [
           {
             "price": 1.63,
-            "gain_pct": 45.5
+            "gain_pct": 39.3
           },
           {
             "price": 1.7115,
-            "gain_pct": 52.8
+            "gain_pct": 46.3
           }
         ],
         "final_100_target": 1.63,
@@ -5013,51 +5014,51 @@
         "earnings_dates_count": 0
       },
       "ticker": "BGLC",
-      "computed_at": "2026-12-23T18:48:08.099070+00:00",
+      "computed_at": "2026-12-23T21:08:04.438092+00:00",
       "float_status": "bound",
       "technical_4h": {
-        "rsi": 57.81,
-        "rsi_prev": 55.04,
-        "rsi_oversold_recent": true,
-        "rsi_turning_up": true,
-        "ema9": 1.1019,
-        "ema20": 0.974,
-        "ema50": 0.8113,
+        "rsi": 58.87,
+        "rsi_prev": 59.35,
+        "rsi_oversold_recent": false,
+        "rsi_turning_up": false,
+        "ema9": 1.1143,
+        "ema20": 0.99,
+        "ema50": 0.8107,
         "ema20_reclaim": true,
         "ema20_rising": true,
         "ema50_reclaim": true,
-        "macd": 0.14456,
-        "macd_signal": 0.13517,
-        "macd_hist": 0.00939,
-        "macd_hist_prev": 0.01788,
+        "macd": 0.14607,
+        "macd_signal": 0.14289,
+        "macd_hist": 0.00318,
+        "macd_hist_prev": 0.00971,
         "macd_cross": false,
         "macd_improving": false,
-        "rvol": 0.01,
-        "volume_ratio": 0.01,
-        "body_pct": 8.73,
+        "rvol": 0.0,
+        "volume_ratio": 0.0,
+        "body_pct": 2.15,
         "volume_confirm": false,
-        "positive_confirmations": 3
+        "positive_confirmations": 2
       },
       "technical_1h": {
-        "rsi": 56.51,
-        "rsi_prev": 54.95,
+        "rsi": 59.17,
+        "rsi_prev": 59.81,
         "rsi_oversold_recent": false,
-        "rsi_turning_up": true,
-        "ema9": 1.1195,
-        "ema20": 1.1148,
-        "ema50": 0.9756,
+        "rsi_turning_up": false,
+        "ema9": 1.1285,
+        "ema20": 1.1182,
+        "ema50": 0.9749,
         "ema20_reclaim": true,
-        "ema20_rising": false,
+        "ema20_rising": true,
         "ema50_reclaim": true,
-        "macd": 0.03999,
-        "macd_signal": 0.07733,
-        "macd_hist": -0.03734,
-        "macd_hist_prev": -0.04266,
+        "macd": 0.04065,
+        "macd_signal": 0.0685,
+        "macd_hist": -0.02785,
+        "macd_hist_prev": -0.03233,
         "macd_cross": false,
         "macd_improving": true,
-        "rvol": 0.01,
-        "volume_ratio": 0.01,
-        "body_pct": 2.74,
+        "rvol": 0.05,
+        "volume_ratio": 0.05,
+        "body_pct": 2.15,
         "volume_confirm": false,
         "positive_confirmations": 3
       },
@@ -5356,15 +5357,15 @@
           "open": 1.145,
           "high": 1.1998,
           "low": 0.96,
-          "close": 1.1199,
-          "volume": 126624,
-          "rsi": 60.37
+          "close": 1.17,
+          "volume": 166031,
+          "rsi": 62.47
         }
       ],
       "discovered_at": "2026-12-18T17:30:13.208117+00:00"
     },
     {
-      "price": 1.57,
+      "price": 1.61,
       "float": "≤ 1.1M",
       "float_exact": false,
       "float_source": "yahoo_outstanding",
@@ -5373,7 +5374,7 @@
       "readiness_score": 35,
       "days_since_peak": 14,
       "base_support": 1.2,
-      "distance_from_base_pct": 30.83,
+      "distance_from_base_pct": 34.17,
       "has_upcoming_catalyst": false,
       "catalyst_detail": "",
       "has_warning": false,
@@ -5387,13 +5388,13 @@
         "bars": 2
       },
       "indicators": {
-        "rsi": 39.17,
-        "rsi_prev": 39.06,
-        "ema9": 1.6223,
-        "ema20": 1.9881,
-        "vwap": 1.5255,
+        "rsi": 39.58,
+        "rsi_prev": 39.04,
+        "ema9": 1.6303,
+        "ema20": 1.9919,
+        "vwap": 1.5265,
         "rvol": 0.03,
-        "macd_hist": 0.27366
+        "macd_hist": 0.27642
       },
       "checklist": [
         {
@@ -5401,7 +5402,7 @@
           "rule": "قريب من منطقة القاع (أقل من 15%)",
           "points": 20,
           "status": false,
-          "note": "البعد الحالي عن القاع 30.8% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
+          "note": "البعد الحالي عن القاع 34.2% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
         },
         {
           "key": "pattern",
@@ -5466,7 +5467,7 @@
       "prior_rally_pct": 289.17,
       "surge_pct": 289.17,
       "max_drawdown_pct": 72.16,
-      "drawdown_pct": 66.38,
+      "drawdown_pct": 65.52,
       "float_shares": 1127493,
       "support": {
         "level": 1.2,
@@ -5474,39 +5475,39 @@
         "stable_sessions": 1,
         "stable_bars": 2,
         "near_support": false,
-        "distance_pct": 30.83,
+        "distance_pct": 34.17,
         "tests": 2,
         "false_breakdown": false,
         "holding": true
       },
       "technical": {
-        "rsi": 39.17,
-        "rsi_prev": 39.06,
+        "rsi": 39.58,
+        "rsi_prev": 39.04,
         "rsi_oversold_recent": true,
         "rsi_turning_up": true,
-        "ema9": 1.6223,
-        "ema20": 1.9881,
-        "ema50": 10.5804,
+        "ema9": 1.6303,
+        "ema20": 1.9919,
+        "ema50": 10.6317,
         "ema20_reclaim": false,
         "ema20_rising": false,
         "ema50_reclaim": false,
-        "macd": -0.87855,
-        "macd_signal": -1.1522,
-        "macd_hist": 0.27366,
-        "macd_hist_prev": 0.2836,
+        "macd": -0.87581,
+        "macd_signal": -1.15224,
+        "macd_hist": 0.27642,
+        "macd_hist_prev": 0.28383,
         "macd_cross": false,
         "macd_improving": false,
         "rvol": 0.03,
         "volume_ratio": 0.03,
-        "body_pct": 0.63,
+        "body_pct": 1.9,
         "volume_confirm": false,
         "positive_confirmations": 1,
-        "vwap": 1.5255,
+        "vwap": 1.5265,
         "vwap_reclaim": true,
         "volume_ok": true,
         "volume_mode": "dry",
         "rsi_recovery_signal": false,
-        "rsi_min_since_peak": 35.04,
+        "rsi_min_since_peak": 35.02,
         "rsi_min_intraday": 37.88,
         "higher_low": false,
         "no_new_low": false,
@@ -5549,29 +5550,29 @@
         "prior_high": 4.67
       },
       "plan": {
-        "entry_price": 1.57,
-        "entry": 1.57,
+        "entry_price": 1.61,
+        "entry": 1.61,
         "entry_low": 1.3,
-        "entry_high": 1.57,
+        "entry_high": 1.61,
         "stop_loss": 1.176,
         "stop": 1.176,
         "stop_basis": "أدنى قاع تشكّل بعد القمة −2%",
-        "stop_pct": -25.1,
-        "target_1": 1.6,
+        "stop_pct": -27.0,
+        "target_1": 2.5873,
         "target_2": 4.67,
-        "tp1_basis": "آخر Lower High",
+        "tp1_basis": "فيبوناتشي 38.2%",
         "targets": [
-          1.6,
+          2.5873,
           4.67
         ],
         "targets_detail": [
           {
-            "price": 1.6,
-            "gain_pct": 1.9
+            "price": 2.5873,
+            "gain_pct": 60.7
           },
           {
             "price": 4.67,
-            "gain_pct": 197.5
+            "gain_pct": 190.1
           }
         ],
         "final_100_target": 4.67,
@@ -5588,53 +5589,53 @@
         "earnings_dates_count": 0
       },
       "ticker": "TWG",
-      "computed_at": "2026-12-23T18:48:08.099070+00:00",
+      "computed_at": "2026-12-23T21:08:04.438092+00:00",
       "float_status": "bound",
       "technical_4h": {
-        "rsi": 42.61,
-        "rsi_prev": 41.11,
+        "rsi": 51.16,
+        "rsi_prev": 50.24,
         "rsi_oversold_recent": false,
         "rsi_turning_up": true,
-        "ema9": 1.5452,
-        "ema20": 1.5658,
-        "ema50": 1.6988,
-        "ema20_reclaim": true,
-        "ema20_rising": false,
-        "ema50_reclaim": false,
-        "macd": -0.04723,
-        "macd_signal": -0.06981,
-        "macd_hist": 0.02258,
-        "macd_hist_prev": 0.02191,
-        "macd_cross": false,
-        "macd_improving": true,
-        "rvol": 0.14,
-        "volume_ratio": 0.14,
-        "body_pct": 1.29,
-        "volume_confirm": false,
-        "positive_confirmations": 2
-      },
-      "technical_1h": {
-        "rsi": 52.57,
-        "rsi_prev": 52.72,
-        "rsi_oversold_recent": false,
-        "rsi_turning_up": false,
-        "ema9": 1.5562,
-        "ema20": 1.5494,
-        "ema50": 1.5389,
+        "ema9": 1.56,
+        "ema20": 1.5534,
+        "ema50": 1.5876,
         "ema20_reclaim": true,
         "ema20_rising": true,
         "ema50_reclaim": true,
-        "macd": 0.00837,
-        "macd_signal": 0.00852,
-        "macd_hist": -0.00015,
-        "macd_hist_prev": -0.0011,
+        "macd": -0.00432,
+        "macd_signal": -0.01834,
+        "macd_hist": 0.01402,
+        "macd_hist_prev": 0.01205,
         "macd_cross": false,
         "macd_improving": true,
-        "rvol": 0.0,
-        "volume_ratio": 0.0,
-        "body_pct": 0.0,
+        "rvol": 0.02,
+        "volume_ratio": 0.02,
+        "body_pct": 0.93,
         "volume_confirm": false,
-        "positive_confirmations": 3
+        "positive_confirmations": 4
+      },
+      "technical_1h": {
+        "rsi": 56.5,
+        "rsi_prev": 54.99,
+        "rsi_oversold_recent": false,
+        "rsi_turning_up": true,
+        "ema9": 1.5778,
+        "ema20": 1.5616,
+        "ema50": 1.5415,
+        "ema20_reclaim": true,
+        "ema20_rising": true,
+        "ema50_reclaim": true,
+        "macd": 0.0169,
+        "macd_signal": 0.01283,
+        "macd_hist": 0.00406,
+        "macd_hist_prev": 0.00311,
+        "macd_cross": false,
+        "macd_improving": true,
+        "rvol": 0.02,
+        "volume_ratio": 0.02,
+        "body_pct": 0.93,
+        "volume_confirm": false,
+        "positive_confirmations": 4
       },
       "chart": [
         {
@@ -5930,16 +5931,16 @@
           "date": "2026-12-23",
           "open": 1.58,
           "high": 1.66,
-          "low": 1.5314,
-          "close": 1.57,
-          "volume": 207681,
-          "rsi": 44.1
+          "low": 1.53,
+          "close": 1.61,
+          "volume": 258698,
+          "rsi": 44.62
         }
       ],
       "discovered_at": "2026-12-12T05:25:55.427078+00:00"
     },
     {
-      "price": 3.8,
+      "price": 3.89,
       "float": "≤ 337K",
       "float_exact": false,
       "float_source": "yahoo_outstanding",
@@ -5948,7 +5949,7 @@
       "readiness_score": 35,
       "days_since_peak": 6,
       "base_support": 2.82,
-      "distance_from_base_pct": 34.75,
+      "distance_from_base_pct": 37.94,
       "has_upcoming_catalyst": false,
       "catalyst_detail": "",
       "has_warning": false,
@@ -5956,19 +5957,19 @@
       "pattern_type": "قاع مزدوج (Double Bottom)",
       "pattern_detail": {
         "type": "قاع مزدوج (Double Bottom)",
-        "detail": "قاعان عند 3.15 و3.19 (فارق أقل من 5%)",
-        "level": 3.189,
-        "neckline": 3.597,
-        "bars": 6
+        "detail": "قاعان عند 2.98 و2.99 (فارق أقل من 5%)",
+        "level": 2.985,
+        "neckline": 4.527,
+        "bars": 2
       },
       "indicators": {
-        "rsi": 32.75,
-        "rsi_prev": 29.57,
-        "ema9": 3.7213,
-        "ema20": 4.9532,
-        "vwap": 3.2258,
-        "rvol": 0.27,
-        "macd_hist": 1.54812
+        "rsi": 33.25,
+        "rsi_prev": 29.62,
+        "ema9": 3.7393,
+        "ema20": 4.9615,
+        "vwap": 3.2374,
+        "rvol": 0.31,
+        "macd_hist": 1.55152
       },
       "checklist": [
         {
@@ -5976,7 +5977,7 @@
           "rule": "قريب من منطقة القاع (أقل من 15%)",
           "points": 20,
           "status": false,
-          "note": "البعد الحالي عن القاع 34.8% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
+          "note": "البعد الحالي عن القاع 37.9% — تجاوز 20% فلا يُوصف السهم بأنه قريب من القاع"
         },
         {
           "key": "pattern",
@@ -6041,7 +6042,7 @@
       "prior_rally_pct": 182.98,
       "surge_pct": 182.98,
       "max_drawdown_pct": 67.29,
-      "drawdown_pct": 52.38,
+      "drawdown_pct": 51.25,
       "float_shares": 336614,
       "support": {
         "level": 2.82,
@@ -6049,39 +6050,39 @@
         "stable_sessions": 1,
         "stable_bars": 2,
         "near_support": false,
-        "distance_pct": 34.75,
+        "distance_pct": 37.94,
         "tests": 2,
         "false_breakdown": false,
         "holding": true
       },
       "technical": {
-        "rsi": 32.75,
-        "rsi_prev": 29.57,
+        "rsi": 33.25,
+        "rsi_prev": 29.62,
         "rsi_oversold_recent": true,
         "rsi_turning_up": true,
-        "ema9": 3.7213,
-        "ema20": 4.9532,
-        "ema50": 34.9103,
+        "ema9": 3.7393,
+        "ema20": 4.9615,
+        "ema50": 34.3495,
         "ema20_reclaim": false,
         "ema20_rising": false,
         "ema50_reclaim": false,
-        "macd": -3.6967,
-        "macd_signal": -5.24483,
-        "macd_hist": 1.54812,
-        "macd_hist_prev": 1.64029,
+        "macd": -3.68455,
+        "macd_signal": -5.23607,
+        "macd_hist": 1.55152,
+        "macd_hist_prev": 1.63776,
         "macd_cross": false,
         "macd_improving": false,
-        "rvol": 0.27,
-        "volume_ratio": 0.27,
-        "body_pct": 20.63,
+        "rvol": 0.31,
+        "volume_ratio": 0.31,
+        "body_pct": 23.49,
         "volume_confirm": false,
         "positive_confirmations": 1,
-        "vwap": 3.2258,
+        "vwap": 3.2374,
         "vwap_reclaim": true,
         "volume_ok": true,
         "volume_mode": "dry",
         "rsi_recovery_signal": false,
-        "rsi_min_since_peak": 29.52,
+        "rsi_min_since_peak": 29.57,
         "rsi_min_intraday": 32.66,
         "higher_low": false,
         "no_new_low": false,
@@ -6112,26 +6113,26 @@
       },
       "pattern": {
         "type": "قاع مزدوج (Double Bottom)",
-        "detail": "قاعان عند 3.15 و3.19 (فارق أقل من 5%)",
-        "level": 3.189,
-        "neckline": 3.597,
-        "bars": 6
+        "detail": "قاعان عند 2.98 و2.99 (فارق أقل من 5%)",
+        "level": 2.985,
+        "neckline": 4.527,
+        "bars": 2
       },
       "chart_levels": {
         "support": 2.82,
-        "neckline": 3.597,
+        "neckline": 4.527,
         "resistance": 4.71,
         "prior_high": 7.98
       },
       "plan": {
-        "entry_price": 3.8,
-        "entry": 3.8,
+        "entry_price": 3.89,
+        "entry": 3.89,
         "entry_low": 2.61,
-        "entry_high": 3.8,
+        "entry_high": 3.89,
         "stop_loss": 2.5578,
         "stop": 2.5578,
         "stop_basis": "القاع (Base Support) −2%",
-        "stop_pct": -32.7,
+        "stop_pct": -34.2,
         "target_1": 4.71,
         "target_2": 7.98,
         "tp1_basis": "آخر Lower High",
@@ -6142,11 +6143,11 @@
         "targets_detail": [
           {
             "price": 4.71,
-            "gain_pct": 23.9
+            "gain_pct": 21.1
           },
           {
             "price": 7.98,
-            "gain_pct": 110.0
+            "gain_pct": 105.1
           }
         ],
         "final_100_target": 7.98,
@@ -6163,53 +6164,53 @@
         "earnings_dates_count": 0
       },
       "ticker": "ZBAO",
-      "computed_at": "2026-12-23T18:48:08.099070+00:00",
+      "computed_at": "2026-12-23T21:08:04.438092+00:00",
       "float_status": "bound",
       "technical_4h": {
-        "rsi": 47.51,
-        "rsi_prev": 43.69,
+        "rsi": 50.44,
+        "rsi_prev": 49.35,
         "rsi_oversold_recent": false,
         "rsi_turning_up": true,
-        "ema9": 3.5387,
-        "ema20": 3.7843,
-        "ema50": 4.1856,
+        "ema9": 3.555,
+        "ema20": 3.714,
+        "ema50": 3.8366,
         "ema20_reclaim": true,
         "ema20_rising": false,
         "ema50_reclaim": false,
-        "macd": -0.28062,
-        "macd_signal": -0.25549,
-        "macd_hist": -0.02513,
-        "macd_hist_prev": -0.07318,
+        "macd": -0.15773,
+        "macd_signal": -0.12329,
+        "macd_hist": -0.03443,
+        "macd_hist_prev": -0.07099,
         "macd_cross": false,
         "macd_improving": true,
         "rvol": 0.0,
         "volume_ratio": 0.0,
-        "body_pct": 11.76,
+        "body_pct": 1.31,
         "volume_confirm": false,
         "positive_confirmations": 2
       },
       "technical_1h": {
-        "rsi": 53.71,
-        "rsi_prev": 47.41,
+        "rsi": 51.55,
+        "rsi_prev": 49.27,
         "rsi_oversold_recent": true,
         "rsi_turning_up": true,
-        "ema9": 3.4706,
-        "ema20": 3.4889,
-        "ema50": 3.7283,
+        "ema9": 3.5463,
+        "ema20": 3.5271,
+        "ema50": 3.7567,
         "ema20_reclaim": true,
         "ema20_rising": true,
-        "ema50_reclaim": true,
-        "macd": -0.09334,
-        "macd_signal": -0.182,
-        "macd_hist": 0.08866,
-        "macd_hist_prev": 0.06774,
+        "ema50_reclaim": false,
+        "macd": -0.05674,
+        "macd_signal": -0.15177,
+        "macd_hist": 0.09503,
+        "macd_hist_prev": 0.08983,
         "macd_cross": false,
         "macd_improving": true,
-        "rvol": 0.0,
-        "volume_ratio": 0.0,
-        "body_pct": 4.25,
+        "rvol": 0.02,
+        "volume_ratio": 0.02,
+        "body_pct": 1.31,
         "volume_confirm": false,
-        "positive_confirmations": 4
+        "positive_confirmations": 3
       },
       "chart": [
         {
@@ -6497,7 +6498,7 @@
           "high": 3.33,
           "low": 2.61,
           "close": 3.19,
-          "volume": 383800,
+          "volume": 428600,
           "rsi": 40.17,
           "swing_low": true
         },
@@ -6506,9 +6507,9 @@
           "open": 3.15,
           "high": 3.91,
           "low": 3.0006,
-          "close": 3.8,
-          "volume": 203284,
-          "rsi": 44.59
+          "close": 3.89,
+          "volume": 229208,
+          "rsi": 45.19
         }
       ],
       "discovered_at": "2026-12-23T03:49:05.855461+00:00"
