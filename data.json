@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:38:15.724940+00:00",
+  "updated_at": "2026-12-25T18:29:01.924168+00:00",
   "strategy": "Bottom Radar — Second Leg Setup",
   "count": 12,
   "diagnostics": {
@@ -10,7 +10,7 @@
     "days_since_peak_pass": 138,
     "float_available": 138,
     "float_exact": 2,
-    "float_pass": 88,
+    "float_pass": 89,
     "float_mode": "auto",
     "float_sources": {
       "yahoo_outstanding": 132,
@@ -18,9 +18,9 @@
       "yahoo_float": 2
     },
     "float_status": {
+      "too_big": 49,
       "bound": 54,
-      "too_big": 50,
-      "unverified": 32,
+      "unverified": 33,
       "exact": 2
     },
     "sec_status": {
@@ -28,15 +28,15 @@
       "used": 4
     },
     "reject_reasons": {
-      "float_too_big": 50,
-      "no_return_to_base": 65,
+      "float_too_big": 49,
+      "no_return_to_base": 66,
       "peak_is_last_bar": 9,
       "breakdown": 2
     },
     "news": {
-      "tickers_with_headlines": 70,
+      "tickers_with_headlines": 71,
       "tickers_with_earnings_dates": 0,
-      "headlines_total": 304,
+      "headlines_total": 314,
       "warnings_found": 0,
       "catalysts_found": 0
     },
@@ -436,7 +436,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "EHGO",
-      "computed_at": "2026-12-25T03:38:15.724940+00:00",
+      "computed_at": "2026-12-25T18:29:01.924168+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 68.97,
@@ -1009,7 +1009,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "FABC",
-      "computed_at": "2026-12-25T03:38:15.724940+00:00",
+      "computed_at": "2026-12-25T18:29:01.924168+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 55.67,
@@ -1360,7 +1360,7 @@
       "discovered_at": "2026-12-17T03:41:33.226369+00:00"
     },
     {
-      "price": 4.065,
+      "price": 4.07,
       "float": "غير مؤكد · أسهم مُصدَرة 14.0M",
       "float_exact": false,
       "float_source": "yahoo_outstanding",
@@ -1369,7 +1369,7 @@
       "readiness_score": 55,
       "days_since_peak": 8,
       "base_support": 3.86,
-      "distance_from_base_pct": 5.31,
+      "distance_from_base_pct": 5.44,
       "has_upcoming_catalyst": false,
       "catalyst_detail": "",
       "has_warning": false,
@@ -1383,13 +1383,13 @@
         "bars": 9
       },
       "indicators": {
-        "rsi": 43.67,
+        "rsi": 43.73,
         "rsi_prev": 39.48,
-        "ema9": 4.1579,
-        "ema20": 4.4457,
-        "vwap": 3.9582,
+        "ema9": 4.1589,
+        "ema20": 4.4462,
+        "vwap": 3.9584,
         "rvol": 0.14,
-        "macd_hist": -0.06241
+        "macd_hist": -0.06209
       },
       "checklist": [
         {
@@ -1397,7 +1397,7 @@
           "rule": "قريب من منطقة القاع (أقل من 15%)",
           "points": 20,
           "status": true,
-          "note": "البعد الحالي عن القاع 5.3%"
+          "note": "البعد الحالي عن القاع 5.4%"
         },
         {
           "key": "pattern",
@@ -1461,7 +1461,7 @@
       "prior_rally_pct": 123.06,
       "surge_pct": 123.06,
       "max_drawdown_pct": 62.6,
-      "drawdown_pct": 52.79,
+      "drawdown_pct": 52.73,
       "float_shares": 14011824,
       "support": {
         "level": 3.86,
@@ -1469,34 +1469,34 @@
         "stable_sessions": 6,
         "stable_bars": 0,
         "near_support": true,
-        "distance_pct": 5.31,
+        "distance_pct": 5.44,
         "tests": 8,
         "false_breakdown": true,
         "holding": false
       },
       "technical": {
-        "rsi": 43.67,
+        "rsi": 43.73,
         "rsi_prev": 39.48,
         "rsi_oversold_recent": true,
         "rsi_turning_up": true,
-        "ema9": 4.1579,
-        "ema20": 4.4457,
-        "ema50": 4.8365,
+        "ema9": 4.1589,
+        "ema20": 4.4462,
+        "ema50": 4.8367,
         "ema20_reclaim": false,
         "ema20_rising": false,
         "ema50_reclaim": false,
-        "macd": -0.3004,
-        "macd_signal": -0.23799,
-        "macd_hist": -0.06241,
+        "macd": -0.3,
+        "macd_signal": -0.23791,
+        "macd_hist": -0.06209,
         "macd_hist_prev": -0.08313,
         "macd_cross": false,
         "macd_improving": true,
         "rvol": 0.14,
         "volume_ratio": 0.14,
-        "body_pct": 6.97,
+        "body_pct": 7.11,
         "volume_confirm": false,
         "positive_confirmations": 2,
-        "vwap": 3.9582,
+        "vwap": 3.9584,
         "vwap_reclaim": true,
         "volume_ok": false,
         "volume_mode": "none",
@@ -1544,14 +1544,14 @@
         "prior_high": 8.61
       },
       "plan": {
-        "entry_price": 4.065,
-        "entry": 4.065,
+        "entry_price": 4.07,
+        "entry": 4.07,
         "entry_low": 3.22,
-        "entry_high": 4.065,
+        "entry_high": 4.07,
         "stop_loss": 3.1556,
         "stop": 3.1556,
         "stop_basis": "القاع (Base Support) −2%",
-        "stop_pct": -22.4,
+        "stop_pct": -22.5,
         "target_1": 5.279,
         "target_2": 8.61,
         "tp1_basis": "فيبوناتشي 38.2%",
@@ -1562,11 +1562,11 @@
         "targets_detail": [
           {
             "price": 5.279,
-            "gain_pct": 29.9
+            "gain_pct": 29.7
           },
           {
             "price": 8.61,
-            "gain_pct": 111.8
+            "gain_pct": 111.5
           }
         ],
         "final_100_target": 8.61,
@@ -1583,7 +1583,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "AASE",
-      "computed_at": "2026-12-25T03:38:15.724940+00:00",
+      "computed_at": "2026-12-25T18:29:01.924168+00:00",
       "float_status": "unverified",
       "float_unverified": true,
       "technical_1h": {
@@ -1902,11 +1902,11 @@
         {
           "date": "2026-12-24",
           "open": 3.8,
-          "high": 4.065,
+          "high": 4.07,
           "low": 3.8,
-          "close": 4.065,
-          "volume": 11355,
-          "rsi": 43.97
+          "close": 4.07,
+          "volume": 11400,
+          "rsi": 44.03
         }
       ],
       "discovered_at": "2026-12-16T20:53:05.405025+00:00"
@@ -2135,7 +2135,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "GIXI",
-      "computed_at": "2026-12-25T03:38:15.724940+00:00",
+      "computed_at": "2026-12-25T18:29:01.924168+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 54.23,
@@ -2709,7 +2709,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "NWGL",
-      "computed_at": "2026-12-25T03:38:15.724940+00:00",
+      "computed_at": "2026-12-25T18:29:01.924168+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 45.58,
@@ -3283,7 +3283,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "BIAF",
-      "computed_at": "2026-12-25T03:38:15.724940+00:00",
+      "computed_at": "2026-12-25T18:29:01.924168+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 65.13,
@@ -3857,7 +3857,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "YAAS",
-      "computed_at": "2026-12-25T03:38:15.724940+00:00",
+      "computed_at": "2026-12-25T18:29:01.924168+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 57.53,
@@ -4431,7 +4431,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "ZBAO",
-      "computed_at": "2026-12-25T03:38:15.724940+00:00",
+      "computed_at": "2026-12-25T18:29:01.924168+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 51.02,
@@ -5006,7 +5006,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "CGTL",
-      "computed_at": "2026-12-25T03:38:15.724940+00:00",
+      "computed_at": "2026-12-25T18:29:01.924168+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 47.95,
@@ -5581,7 +5581,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "TWG",
-      "computed_at": "2026-12-25T03:38:15.724940+00:00",
+      "computed_at": "2026-12-25T18:29:01.924168+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 46.12,
@@ -6157,7 +6157,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "NCI",
-      "computed_at": "2026-12-25T03:38:15.724940+00:00",
+      "computed_at": "2026-12-25T18:29:01.924168+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 38.88,
@@ -6732,7 +6732,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "BGLC",
-      "computed_at": "2026-12-25T03:38:15.724940+00:00",
+      "computed_at": "2026-12-25T18:29:01.924168+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 60.17,
