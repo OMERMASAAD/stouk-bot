@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-29T22:09:37.690902+00:00",
+ "updated_at": "2026-12-29T22:11:46.753722+00:00",
  "session_date": "2026-12-29",
  "master_count": 249,
  "master_built_on": "2026-12-29",
  "items": [
   {
-   "price": 0.62,
+   "price": 0.61,
    "day_high": 1.06,
    "day_low": 0.6002,
-   "drop_pct": -41.5,
+   "drop_pct": -42.5,
    "hold_min": 5,
    "hold_needed": 60,
-   "base_low": 0.6002,
+   "base_low": 0.61,
    "near_low": true,
-   "dist_from_low_pct": 3.3,
-   "target": 0.775,
+   "dist_from_low_pct": 1.6,
+   "target": 0.7625,
    "target_pct": 25.0,
-   "rsi": 28.3,
-   "rsi_min": 28.3,
+   "rsi": 27.6,
+   "rsi_min": 27.6,
    "obv": "انحراف إيجابي",
    "macd": "سلبي",
    "checks": {
@@ -30,10 +30,10 @@
    "strength_score": 30,
    "strength_label": "يحتاج متابعة",
    "volume_last": 0,
-   "volume_avg": 26241,
+   "volume_avg": 24998,
    "rvol": 0.0,
    "dollar_volume": 0.0,
-   "last_bar": "2026-12-29T17:05:00-05:00",
+   "last_bar": "2026-12-29T17:11:45-05:00",
    "ticker": "LNKS",
    "float": 1606613,
    "float_status": "bound",
@@ -55,17 +55,24 @@
       "macd": false
      },
      "rvol": 0.0
+    },
+    {
+     "last_bar": "2026-12-29T17:11:45-05:00",
+     "price": 0.61,
+     "drop_pct": -42.5,
+     "hold_min": 5,
+     "strength_score": 30,
+     "complete": false,
+     "checks": {
+      "base": false,
+      "rsi": false,
+      "obv": true,
+      "macd": false
+     },
+     "rvol": 0.0
     }
    ],
    "chart": [
-    {
-     "time": "2026-12-29T09:55:00-05:00",
-     "open": 0.6944,
-     "high": 0.7,
-     "low": 0.6453,
-     "close": 0.7,
-     "volume": 6311
-    },
     {
      "time": "2026-12-29T10:00:00-05:00",
      "open": 0.699,
@@ -304,7 +311,7 @@
      "high": 0.8539,
      "low": 0.8,
      "close": 0.8499,
-     "volume": 51007
+     "volume": 50796
     },
     {
      "time": "2026-12-29T13:30:00-05:00",
@@ -312,7 +319,7 @@
      "high": 0.87,
      "low": 0.81,
      "close": 0.82,
-     "volume": 15507
+     "volume": 15718
     },
     {
      "time": "2026-12-29T13:35:00-05:00",
@@ -633,6 +640,14 @@
      "low": 0.6002,
      "close": 0.62,
      "volume": 0
+    },
+    {
+     "time": "2026-12-29T17:11:45-05:00",
+     "open": 0.61,
+     "high": 0.61,
+     "low": 0.61,
+     "close": 0.61,
+     "volume": 0
     }
    ]
   },
@@ -776,7 +791,7 @@
      "high": 0.8174,
      "low": 0.8173,
      "close": 0.8174,
-     "volume": 2222
+     "volume": 2122
     },
     {
      "time": "2026-12-28T15:50:00-05:00",
@@ -784,7 +799,7 @@
      "high": 0.8495,
      "low": 0.8495,
      "close": 0.8495,
-     "volume": 444
+     "volume": 544
     },
     {
      "time": "2026-12-28T16:00:00-05:00",
@@ -1116,7 +1131,7 @@
     },
     {
      "time": "2026-12-29T14:50:00-05:00",
-     "open": 0.7638,
+     "open": 0.7811,
      "high": 0.7811,
      "low": 0.7,
      "close": 0.7252,
@@ -1208,7 +1223,7 @@
      "high": 0.7172,
      "low": 0.7085,
      "close": 0.7085,
-     "volume": 13896
+     "volume": 13884
     },
     {
      "time": "2026-12-29T16:00:00-05:00",
@@ -1216,7 +1231,7 @@
      "high": 0.7139,
      "low": 0.7139,
      "close": 0.7139,
-     "volume": 833
+     "volume": 845
     },
     {
      "time": "2026-12-29T16:05:00-05:00",
@@ -1272,22 +1287,13 @@
  "purged": [],
  "diagnostics": {
   "reasons": {
-   "no_drop": 118,
-   "stale": 128,
+   "no_drop": 112,
+   "stale": 134,
    "ok": 2,
    "no_data": 1
   }
  },
  "scan_log": [
-  {
-   "at": "2026-12-08T07:05:12.585580+00:00",
-   "ok": true,
-   "coverage_pct": 100.0,
-   "frames": 243,
-   "master": 243,
-   "items": 0,
-   "complete": 0
-  },
   {
    "at": "2026-12-08T08:58:17.182021+00:00",
    "ok": true,
@@ -2142,10 +2148,19 @@
    "master": 249,
    "items": 2,
    "complete": 0
+  },
+  {
+   "at": "2026-12-29T22:11:46.753722+00:00",
+   "ok": true,
+   "coverage_pct": 99.6,
+   "frames": 248,
+   "master": 249,
+   "items": 2,
+   "complete": 0
   }
  ],
  "last_scan": {
-  "at": "2026-12-29T22:09:37.690902+00:00",
+  "at": "2026-12-29T22:11:46.753722+00:00",
   "ok": true,
   "coverage_pct": 99.6,
   "frames": 248,
