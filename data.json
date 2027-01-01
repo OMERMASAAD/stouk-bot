@@ -1,24 +1,24 @@
 {
-  "updated_at": "2027-01-01T04:19:04.863409+00:00",
+  "updated_at": "2027-01-01T19:34:59.476350+00:00",
   "strategy": "Bottom Radar — Second Leg Setup",
   "count": 18,
   "diagnostics": {
     "symbols_total": 6851,
-    "data_coverage_pct": 93.7,
-    "price_pass": 1213,
+    "data_coverage_pct": 93.8,
+    "price_pass": 1215,
     "prior_rally_pass": 322,
     "days_since_peak_pass": 146,
     "float_available": 145,
     "float_exact": 0,
-    "float_pass": 97,
+    "float_pass": 96,
     "float_mode": "auto",
     "float_sources": {
       "yahoo_outstanding": 142,
       "sec_edgar": 3
     },
     "float_status": {
-      "too_big": 49,
-      "bound": 61,
+      "too_big": 50,
+      "bound": 60,
       "unverified": 35,
       "unknown": 1
     },
@@ -28,15 +28,15 @@
       "error": 1
     },
     "reject_reasons": {
-      "float_too_big": 49,
-      "no_return_to_base": 70,
+      "float_too_big": 50,
+      "no_return_to_base": 69,
       "peak_is_last_bar": 7,
       "breakdown": 4
     },
     "news": {
-      "tickers_with_headlines": 79,
+      "tickers_with_headlines": 77,
       "tickers_with_earnings_dates": 0,
-      "headlines_total": 362,
+      "headlines_total": 358,
       "warnings_found": 0,
       "catalysts_found": 0
     },
@@ -155,11 +155,11 @@
       },
       {
         "ticker": "THH",
-        "reason": "no_return_to_base",
+        "reason": "float_too_big",
         "price": 2.27,
         "rally_pct": 131.3,
         "days_since_peak": 1,
-        "float": 5025929
+        "float": 30025929
       }
     ]
   },
@@ -436,7 +436,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "VRAX",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 62.91,
@@ -1009,7 +1009,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "YAAS",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 53.93,
@@ -1583,7 +1583,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "BIAF",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 55.15,
@@ -1596,9 +1596,9 @@
         "ema20_reclaim": true,
         "ema20_rising": true,
         "ema50_reclaim": true,
-        "macd": 0.02387,
-        "macd_signal": 0.026,
-        "macd_hist": -0.00213,
+        "macd": 0.02388,
+        "macd_signal": 0.02601,
+        "macd_hist": -0.00214,
         "macd_hist_prev": -0.00238,
         "macd_cross": false,
         "macd_improving": true,
@@ -2076,7 +2076,7 @@
         "volume_mode": "none",
         "rsi_recovery_signal": false,
         "rsi_min_since_peak": 31.36,
-        "rsi_min_intraday": 39.86,
+        "rsi_min_intraday": 39.92,
         "higher_low": false,
         "no_new_low": true,
         "stable_bars": 11,
@@ -2157,23 +2157,23 @@
         "earnings_dates_count": 0
       },
       "ticker": "FABC",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "bound",
       "technical_4h": {
-        "rsi": 59.73,
-        "rsi_prev": 50.88,
+        "rsi": 59.74,
+        "rsi_prev": 50.9,
         "rsi_oversold_recent": false,
         "rsi_turning_up": true,
-        "ema9": 1.4127,
-        "ema20": 1.3935,
-        "ema50": 1.2982,
+        "ema9": 1.4126,
+        "ema20": 1.3933,
+        "ema50": 1.298,
         "ema20_reclaim": true,
         "ema20_rising": false,
         "ema50_reclaim": true,
-        "macd": 0.0403,
+        "macd": 0.0404,
         "macd_signal": 0.05923,
-        "macd_hist": -0.01893,
-        "macd_hist_prev": -0.02832,
+        "macd_hist": -0.01883,
+        "macd_hist_prev": -0.0282,
         "macd_cross": false,
         "macd_improving": true,
         "rvol": 1.52,
@@ -2183,20 +2183,20 @@
         "positive_confirmations": 4
       },
       "technical_1h": {
-        "rsi": 55.29,
-        "rsi_prev": 42.12,
+        "rsi": 55.24,
+        "rsi_prev": 42.21,
         "rsi_oversold_recent": false,
         "rsi_turning_up": true,
         "ema9": 1.3685,
-        "ema20": 1.3978,
-        "ema50": 1.4558,
+        "ema20": 1.3977,
+        "ema50": 1.4557,
         "ema20_reclaim": true,
         "ema20_rising": false,
         "ema50_reclaim": true,
-        "macd": -0.03963,
-        "macd_signal": -0.04545,
-        "macd_hist": 0.00582,
-        "macd_hist_prev": -0.00767,
+        "macd": -0.03956,
+        "macd_signal": -0.04537,
+        "macd_hist": 0.00581,
+        "macd_hist_prev": -0.00768,
         "macd_cross": true,
         "macd_improving": true,
         "rvol": 3.17,
@@ -2732,7 +2732,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "CGTL",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 51.7,
@@ -3226,7 +3226,7 @@
         "volume_mode": "none",
         "rsi_recovery_signal": false,
         "rsi_min_since_peak": 41.09,
-        "rsi_min_intraday": 31.18,
+        "rsi_min_intraday": 31.19,
         "higher_low": false,
         "no_new_low": false,
         "stable_bars": 1,
@@ -3307,7 +3307,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "NUCL",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "unverified",
       "float_unverified": true,
       "technical_4h": {
@@ -3316,15 +3316,15 @@
         "rsi_oversold_recent": false,
         "rsi_turning_up": true,
         "ema9": 2.1029,
-        "ema20": 2.2102,
-        "ema50": 2.145,
+        "ema20": 2.21,
+        "ema50": 2.1448,
         "ema20_reclaim": false,
         "ema20_rising": false,
         "ema50_reclaim": false,
-        "macd": -0.05251,
-        "macd_signal": 0.04062,
-        "macd_hist": -0.09314,
-        "macd_hist_prev": -0.10671,
+        "macd": -0.05237,
+        "macd_signal": 0.04076,
+        "macd_hist": -0.09313,
+        "macd_hist_prev": -0.1067,
         "macd_cross": false,
         "macd_improving": true,
         "rvol": 0.42,
@@ -3883,7 +3883,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "TWG",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 48.76,
@@ -4459,7 +4459,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "ANTA",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "unverified",
       "float_unverified": true,
       "technical_4h": {
@@ -4479,8 +4479,8 @@
         "macd_hist_prev": -0.07714,
         "macd_cross": false,
         "macd_improving": false,
-        "rvol": 0.1,
-        "volume_ratio": 0.1,
+        "rvol": 0.09,
+        "volume_ratio": 0.09,
         "body_pct": 3.25,
         "volume_confirm": false,
         "positive_confirmations": 0
@@ -4502,8 +4502,8 @@
         "macd_hist_prev": -0.0296,
         "macd_cross": false,
         "macd_improving": false,
-        "rvol": 0.17,
-        "volume_ratio": 0.17,
+        "rvol": 0.16,
+        "volume_ratio": 0.16,
         "body_pct": 3.25,
         "volume_confirm": false,
         "positive_confirmations": 0
@@ -5036,7 +5036,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "AASE",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "unverified",
       "float_unverified": true,
       "technical_4h": {
@@ -5381,7 +5381,7 @@
           "high": 3.94,
           "low": 3.8,
           "close": 3.94,
-          "volume": 1741,
+          "volume": 2000,
           "rsi": 42.76
         }
       ],
@@ -5613,7 +5613,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "GIXI",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 43.07,
@@ -7344,7 +7344,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "BLIV",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "unverified",
       "float_unverified": true,
       "technical_4h": {
@@ -7841,7 +7841,7 @@
         "volume_mode": "none",
         "rsi_recovery_signal": false,
         "rsi_min_since_peak": 32.09,
-        "rsi_min_intraday": 20.13,
+        "rsi_min_intraday": 20.12,
         "higher_low": false,
         "no_new_low": false,
         "stable_bars": 1,
@@ -7922,7 +7922,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "HOST",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "unverified",
       "float_unverified": true,
       "technical_4h": {
@@ -7942,8 +7942,8 @@
         "macd_hist_prev": -0.06372,
         "macd_cross": false,
         "macd_improving": false,
-        "rvol": 0.72,
-        "volume_ratio": 0.72,
+        "rvol": 0.7,
+        "volume_ratio": 0.7,
         "body_pct": 14.53,
         "volume_confirm": false,
         "positive_confirmations": 0
@@ -8500,7 +8500,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "UZX",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 29.52,
@@ -9077,7 +9077,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "AXNX",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 44.95,
@@ -9654,7 +9654,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "FRSX",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 33.47,
@@ -10231,7 +10231,7 @@
         "earnings_dates_count": 0
       },
       "ticker": "NWGL",
-      "computed_at": "2027-01-01T04:19:04.863409+00:00",
+      "computed_at": "2027-01-01T19:34:59.476350+00:00",
       "float_status": "bound",
       "technical_4h": {
         "rsi": 52.52,
